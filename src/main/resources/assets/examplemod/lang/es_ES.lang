@@ -1,0 +1,957 @@
+# Items
+
+item.bedrockBreaker.name=El Rompe Roca Base
+item.ItemGoblinMace.name=Maza Goblin
+item.HotKnife.name=Cuchillo a 1,000 Grados
+item.StopSign.name=Señal de Stop
+item.mace.name=Maza
+item.Bannana.name=Plátano
+item.GreasyCape.name=Capa Grasienta
+item.RegalCape.name=Capa Regal
+item.CreeperCape.name=Capa Creeper
+item.1UpCape.name=Capa 1-Up
+item.AbstractCape.name=Capa Abstracta
+item.AlphaCape.name=Capa Alfa
+item.AmethystCape.name=Capa de Amatista
+item.BakedCape.name=Capa Horneada
+item.BambooCape.name=Capa de Bambú
+item.BarrierCape.name=Capa de Barrera
+item.BattleCape.name=Capa de Batalla
+item.BearCape.name=Capa de Oso
+item.BeeCape.name=Capa de Abeja
+item.BlazeCape.name=Capa Blaze
+item.BlocksCape.name=Capa de Bloques
+item.BloodMoonCape.name=Capa de Luna de Sangre
+item.GildedBlueCape.name=Capa Azul Dorada
+item.BowCape.name=Capa de Arco
+item.BurntCape.name=Capa Quemada
+item.BzombieCape.name=Capa Bzombie
+item.CakeCape.name=Capa de Pastel
+item.CandyCake.name=Capa de Dulce
+item.Cape!.name=¡Capa!
+item.CardCape.name=Capa de Carta
+item.CherryCape.name=Capa de Cereza
+item.ChestCape.name=Capa de Cofre
+item.ChickenCape.name=Capa de Pollo
+item.ChorusCape.name=Capa de Chorus
+item.CobaltCape.name=Capa de Cobalto
+item.CogCape.name=Capa de Engranaje
+item.CommandCape.name=Capa de Comando
+item.CookieCape.name=Capa de Galleta
+item.CoolCape.name=Capa Genial
+item.CowCape.name=Capa de Vaca
+item.CrossCape.name=Capa de Cruz
+item.CrownCape.name=Capa de Corona
+item.DarkCape.name=Capa Oscura
+item.DawnCape.name=Capa del Amanecer
+item.DiamondPickCape.name=Capa de Pico de Diamante
+item.DiamondSwordCape.name=Capa de Espada de Diamante
+item.DungeonsCape.name=Capa de Mazmorras
+item.EmeraldCape.name=Capa de Esmeralda
+item.EndCape.name=Capa del End
+item.EnderCape.name=Capa Ender
+item.EndermanCape.name=Capa Enderman
+item.FeatherCape.name=Capa de Pluma
+item.FireCape.name=Capa de Fuego
+item.FishCape.name=Capa de Pez
+item.FishingCape.name=Capa de Pesca
+item.FossilCape.name=Capa de Fósil
+item.FoxCape.name=Capa de Zorro
+item.FreedomCape.name=Capa de la Libertad
+item.GappleCape.name=Capa de Manzana Dorada
+item.GildedCape.name=Capa Dorada
+item.GlowsquidCape.name=Capa Calamar Brillante
+item.GoldPickCape.name=Capa de Pico de Oro
+item.GolemCape.name=Capa de Gólem
+item.GrassCape.name=Capa de Hierba
+item.Gildedblackcape.name=Capa Negra Dorada
+item.GuardianCape.name=Capa de Guardián
+item.HammerCape.name=Capa de Martillo
+item.HardcoreCape.name=Capa Hardcore
+item.HollowCape.name=Capa Hueca
+item.HoneycomeCape.name=Capa de Panal
+item.HypixelCape.name=Capa Hypixel
+item.IceCape.name=Capa de Hielo
+item.JCape.name=Capa J
+item.JollyCape.name=Capa Alegre
+item.KermitCape.name=Capa Kermit
+item.KirbyCape.name=Capa Kirby
+item.BunnyCape.name=Capa de Conejo
+item.MagmaCubeCape.name=Capa de Cubo de Magma
+item.MinecoinCape.name=Capa de Minecoin
+item.MoonCape.name=Capa de Luna
+item.MountainCape.name=Capa de Montaña
+item.NetherPortalCape.name=Capa de Portal del Nether
+item.NightCape.name=Capa Nocturna
+item.OldOneCape.name=Capa del Antiguo
+item.OmegaCape.name=Capa Omega
+item.OverworldCape.name=Capa del Mundo Principal
+item.PandaCape.name=Capa de Panda
+item.ParrotCape.name=Capa de Loro
+item.PenguinCape.name=Capa de Pingüino
+item.PepeCape.name=Capa Pepe
+item.PigCape.name=Capa de Cerdo
+item.PikaCape.name=Capa Pika
+item.PirateCape.name=Capa Pirata
+item.PotionCape.name=Capa de Poción
+item.Pumpkape.name=Capa de Calabaza
+item.PurpleGuyCape.name=Capa del Hombre Morado
+item.Cape?.name=¿Capa?
+item.RacoonCape.name=Capa de Mapache
+item.RainCape.name=Capa de Lluvia
+item.RedstoneCape.name=Capa de Redstone
+item.RoseCape.name=Capa de Rosa
+item.ScarabCape.name=Capa de Escarabajo
+item.SkulkCape.name=Capa Skulk
+item.SkullCape.name=Capa de Calavera
+item.SlimeCape.name=Capa de Slime
+item.SlimeyCape.name=Capa Viscosa
+item.SnowballCape.name=Capa de Bola de Nieve
+item.SnowmanCape.name=Capa de Muñeco de Nieve
+item.SpiderCape.name=Capa de Araña
+item.StinkyCape.name=Capa Apestosa
+item.StormCape.name=Capa de Tormenta
+item.StrawberryCape.name=Capa de Fresa
+item.SunsetCape.name=Capa del Atardecer
+item.SusCape.name=Capa Sospechosa
+item.TaoCape.name=Capa Tao
+item.TempleCape.name=Capa de Templo
+item.TigerCape.name=Capa de Tigre
+item.TNTCape.name=Capa TNT
+item.TransformationCape.name=Capa de Transformación
+item.TrollCape.name=Capa Troll
+item.TwilightCape.name=Capa del Crepúsculo
+item.WardenCape.name=Capa del Guardián
+item.WatermelonCape.name=Capa de Sandía
+item.WitherCape.name=Capa Wither
+item.WitherskullCape.name=Capa de Calavera Wither
+item.XmasCape.name=Capa Navideña
+item.YourCape.name=Tu Capa
+item.piston_cape.name=Capa de Pistón
+
+item.adamantine_bow.name=Arco de Adamantino
+item.amordrine_bow.name=Arco de Amordrina
+item.angmallen_bow.name=Arco de Angmallen
+item.astralSilver_bow.name=Arco de Plata Astral
+item.atlarus_bow.name=Arco de Atlarus
+item.blackSteel_bow.name=Arco de Acero Negro
+item.brass_bow.name=Arco de Latón
+item.bronze_bow.name=Arco de Bronce
+item.carmot_bow.name=Arco de Carmot
+item.celenegil_bow.name=Arco de Celenegil
+item.ceruclase_bow.name=Arco de Ceruclase
+item.copper_bow.name=Arco de Cobre
+item.damascusSteel_bow.name=Arco de Acero de Damasco
+item.deepIron_bow.name=Arco de Hierro Profundo
+item.desichalkos_bow.name=Arco de Desichalkos
+item.electrum_bow.name=Arco de Electro
+item.eximite_bow.name=Arco de Eximita
+item.haderoth_bow.name=Arco de Haderoth
+item.hepatizon_bow.name=Arco de Hepatizon
+item.ignatius_bow.name=Arco de Ignatius
+item.inolashite_bow.name=Arco de Inolashite
+item.kalendrite_bow.name=Arco de Kalendrite
+item.midasium_bow.name=Arco de Midasio
+item.mithril_bow.name=Arco de Mithril
+item.orichalcum_bow.name=Arco de Oricalco
+item.oureclase_bow.name=Arco de Oureclase
+item.platinum_bow.name=Arco de Platino
+item.prometheum_bow.name=Arco de Prometeo
+item.quicksilver_bow.name=Arco de Mercurio
+item.sanguinite_bow.name=Arco de Sanguinita
+item.shadowIron_bow.name=Arco de Hierro Sombrío
+item.shadowSteel_bow.name=Arco de Acero Sombrío
+item.silver_bow.name=Arco de Plata
+item.steel_bow.name=Arco de Acero
+item.tartarite_bow.name=Arco de Tartarita
+item.vulcanite_bow.name=Arco de Vulcanita
+item.vyroxeres_bow.name=Arco de Vyroxeres
+
+item.luckyHorseshoe.name=Herradura de la Suerte
+item.ItemBezoar.name=Bezoar
+item.cloudInABottle.name=Nube en una Botella
+item.gravityBelt.name=Cinturón de Gravedad
+item.ringOverclocking.name=Anillo de Sobrevelocidad
+item.ItemCyclopsEye.name=Ojo de Cíclope
+item.cyclops_skull.name=Cráneo de Cíclope
+item.troll_skull.name=Cráneo de Trol
+item.shiny_scales.name=Escamas Brillantes
+item.siren_tear.name=Lágrima de Sirena
+item.hippocampus_slapper.name=Golpeador de Hipocampo
+item.hippocampus_fin.name=Aleta de Hipocampo
+
+item.balloon.name=Globo
+item.forbiddenFruit.name=Fruta Prohibida
+item.forbiddenFruit.desc.0=§7Otorga inmunidad al Hambre
+item.forbiddenFruit.desc.1=§7Otorga inmunidad a las Náuseas
+item.obsidianSkull.name=Cráneo de Obsidiana
+item.obsidianSkull.desc.0=§7Otorga Resistencia al Fuego
+item.obsidianSkull.desc.1=§7Inmunidad a las quemaduras
+item.sunglasses.name=Gafas de Sol
+item.crossNecklace.name=Collar de Cruz
+item.crossNecklace.desc.0=§7Otorga invencibilidad extendida tras recibir daño
+
+
+item.sheepDisguiseHelmet.name=Casco de Disfraz de Oveja
+item.sheepDisguiseChestplate.name=Pechera de Disfraz de Oveja
+item.sheepDisguiseLeggings.name=Pantalones de Disfraz de Oveja
+item.sheepDisguiseBoots.name=Botas de Disfraz de Oveja
+item.itemChitenYellow.name=Quitina de Gusano de la Muerte Amarillo
+item.itemChitenWhite.name=Quitina de Gusano de la Muerte Blanco
+item.itemChitenRed.name=Quitina de Gusano de la Muerte Rojo
+item.deathworm_egg.name=Huevo de Gusano de la Muerte
+item.iceandfire.deathworm_egg.name=Huevo de Gusano de la Muerte
+item.deathworm_egg_giant.name=Huevo de Gusano de la Muerte Gigante
+item.iceandfire.deathworm_egg_giant.name=Huevo de Gusano de la Muerte Gigante
+item.deathworm_yellow_helmet.name=Casco de Gusano de la Muerte Amarillo
+item.deathworm_yellow_chestplate.name=Pechera de Gusano de la Muerte Amarillo
+item.deathworm_yellow_leggings.name=Pantalones de Gusano de la Muerte Amarillo
+item.deathworm_yellow_boots.name=Botas de Gusano de la Muerte Amarillo
+
+item.deathworm_white_helmet.name=Casco de Gusano de la Muerte Blanco
+item.deathworm_white_chestplate.name=Pechera de Gusano de la Muerte Blanco
+item.deathworm_white_leggings.name=Pantalones de Gusano de la Muerte Blanco
+item.deathworm_white_boots.name=Botas de Gusano de la Muerte Blanco
+
+item.deathworm_red_helmet.name=Casco de Gusano de la Muerte Rojo
+item.deathworm_red_chestplate.name=Pechera de Gusano de la Muerte Rojo
+item.deathworm_red_leggings.name=Pantalones de Gusano de la Muerte Rojo
+item.deathworm_red_boots.name=Botas de Gusano de la Muerte Rojo
+
+
+
+item.iceandfire.troll_weapon.axe.name=Hacha del Trol
+item.iceandfire.troll_weapon.column.name=Columna de Piedra del Trol
+item.iceandfire.troll_weapon.column_forest.name=Columna Musgosa del Trol
+item.iceandfire.troll_weapon.column_frost.name=Columna Helada del Trol
+item.iceandfire.troll_weapon.hammer.name=Martillo del Trol
+item.iceandfire.troll_weapon.trunk.name=Tronco del Trol
+item.iceandfire.troll_weapon.trunk_frost.name=Tronco Helado del Trol
+item.troll_tusk.name=Colmillo de Trol
+item.troll_leather_forest.name=Cuero de Trol del Bosque
+item.troll_leather_frost.name=Cuero de Trol de las Nieves
+item.troll_leather_mountain.name=Cuero de Trol de Montaña
+item.forest_troll_leather_helmet.name=Casco de Cuero de Trol del Bosque
+item.forest_troll_leather_chestplate.name=Pechera de Cuero de Trol del Bosque
+item.forest_troll_leather_leggings.name=Pantalones de Cuero de Trol del Bosque
+item.forest_troll_leather_boots.name=Botas de Cuero de Trol del Bosque
+item.frost_troll_leather_helmet.name=Casco de Cuero de Trol de las Nieves
+item.frost_troll_leather_chestplate.name=Pechera de Cuero de Trol de las Nieves
+item.frost_troll_leather_leggings.name=Pantalones de Cuero de Trol de las Nieves
+item.frost_troll_leather_boots.name=Botas de Cuero de Trol de las Nieves
+item.mountain_troll_leather_helmet.name=Casco de Cuero de Trol de Montaña
+item.mountain_troll_leather_chestplate.name=Pechera de Cuero de Trol de Montaña
+item.mountain_troll_leather_leggings.name=Pantalones de Cuero de Trol de Montaña
+item.mountain_troll_leather_boots.name=Botas de Cuero de Trol de Montaña
+item.iceandfire.troll_leather_armor_helmet.desc=-10%% Daño de Proyectil
+item.iceandfire.troll_leather_armor_chestplate.desc=-30%% Daño de Proyectil
+item.iceandfire.troll_leather_armor_leggings.desc=-20%% Daño de Proyectil
+item.iceandfire.troll_leather_armor_boots.desc=-10%% Daño de Proyectil
+item.iceandfire.legendary_weapon.desc=§6Arma Legendaria
+
+item.bone_gloves.name=Guantes de Hueso
+item.bone_pendant.name=Colgante de Hueso
+item.bone_ring.name=Anillo de Hueso
+
+item.lurker_gloves.name=Guantes de Piel de Acechador
+
+item.valonite_gloves.name=Guantes de Valonita
+item.valonite_pendant.name=Colgante de Valonita
+item.valonite_ring.name=Anillo de Valonita
+
+item.syrmorite_gloves.name=Guantes de Syrmorita
+item.syrmorite_pendant.name=Colgante de Syrmorita
+item.syrmorite_ring.name=Anillo de Syrmorita
+
+item.carmot_gloves.name=Guantes de Carmot
+item.carmot_pendant.name=Colgante de Carmot
+item.carmot_ring.name=Anillo de Carmot
+
+item.silver_gloves.name=Guantes de Plata
+item.silver_pendant.name=Colgante de Plata
+item.silver_ring.name=Anillo de Plata
+
+item.deepiron_gloves.name=Guantes de Hierro Profundo
+item.deepiron_pendant.name=Colgante de Hierro Profundo
+item.deepiron_ring.name=Anillo de Hierro Profundo
+
+item.astralsilver_gloves.name=Guantes de Plata Astral
+item.astralsilver_pendant.name=Colgante de Plata Astral
+item.astralsilver_ring.name=Anillo de Plata Astral
+
+item.platinum_gloves.name=Guantes de Platino
+item.platinum_pendant.name=Colgante de Platino
+item.platinum_ring.name=Anillo de Platino
+
+item.oureclase_gloves.name=Guantes de Oureclase
+item.oureclase_pendant.name=Colgante de Oureclase
+item.oureclase_ring.name=Anillo de Oureclase
+
+item.shadowiron_gloves.name=Guantes de Hierro Sombrío
+item.shadowiron_pendant.name=Colgante de Hierro Sombrío
+item.shadowiron_ring.name=Anillo de Hierro Sombrío
+
+item.orichalcum_gloves.name=Guantes de Oricalco
+item.orichalcum_pendant.name=Colgante de Oricalco
+item.orichalcum_ring.name=Anillo de Oricalco
+
+item.ignatius_gloves.name=Guantes de Ignatius
+item.ignatius_pendant.name=Colgante de Ignatius
+item.ignatius_ring.name=Anillo de Ignatius
+
+item.midasium_gloves.name=Guantes de Midasio
+item.midasium_pendant.name=Colgante de Midasio
+item.midasium_ring.name=Anillo de Midasio
+
+item.vyroxeres_gloves.name=Guantes de Vyroxeres
+item.vyroxeres_pendant.name=Colgante de Vyroxeres
+item.vyroxeres_ring.name=Anillo de Vyroxeres
+
+item.ceruclase_gloves.name=Guantes de Ceruclase
+item.ceruclase_pendant.name=Colgante de Ceruclase
+item.ceruclase_ring.name=Anillo de Ceruclase
+
+item.sanguinite_gloves.name=Guantes de Sanguinita
+item.sanguinite_pendant.name=Colgante de Sanguinita
+item.sanguinite_ring.name=Anillo de Sanguinita
+
+item.kalendrite_gloves.name=Guantes de Kalendrite
+item.kalendrite_pendant.name=Colgante de Kalendrite
+item.kalendrite_ring.name=Anillo de Kalendrite
+
+item.copper_gloves.name=Guantes de Cobre
+item.copper_pendant.name=Colgante de Cobre
+item.copper_ring.name=Anillo de Cobre
+
+item.brass_gloves.name=Guantes de Latón
+item.brass_pendant.name=Colgante de Latón
+item.brass_ring.name=Anillo de Latón
+
+item.bronze_gloves.name=Guantes de Bronce
+item.bronze_pendant.name=Colgante de Bronce
+item.bronze_ring.name=Anillo de Bronce
+
+item.electrum_gloves.name=Guantes de Electro
+item.electrum_pendant.name=Colgante de Electro
+item.electrum_ring.name=Anillo de Electro
+
+item.prometheum_gloves.name=Guantes de Prometeo
+item.prometheum_pendant.name=Colgante de Prometeo
+item.prometheum_ring.name=Anillo de Prometeo
+
+item.quicksilver_gloves.name=Guantes de Mercurio
+item.quicksilver_pendant.name=Colgante de Mercurio
+item.quicksilver_ring.name=Anillo de Mercurio
+
+item.steel_gloves.name=Guantes de Acero
+item.steel_pendant.name=Colgante de Acero
+item.steel_ring.name=Anillo de Acero
+
+item.damascusSteel_gloves.name=Guantes de Acero de Damasco
+item.damascusSteel_pendant.name=Colgante de Acero de Damasco
+item.damascusSteel_ring.name=Anillo de Acero de Damasco
+
+item.angmallen_gloves.name=Guantes de Angmallen
+item.angmallen_pendant.name=Colgante de Angmallen
+item.angmallen_ring.name=Anillo de Angmallen
+
+item.hepatizon_gloves.name=Guantes de Hepatizon
+item.hepatizon_pendant.name=Colgante de Hepatizon
+item.hepatizon_ring.name=Anillo de Hepatizon
+
+item.celenegil_gloves.name=Guantes de Celenegil
+item.celenegil_pendant.name=Colgante de Celenegil
+item.celenegil_ring.name=Anillo de Celenegil
+
+item.haderoth_gloves.name=Guantes de Haderoth
+item.haderoth_pendant.name=Colgante de Haderoth
+item.haderoth_ring.name=Anillo de Haderoth
+
+item.eximite_gloves.name=Guantes de Eximita
+item.eximite_pendant.name=Colgante de Eximita
+item.eximite_ring.name=Anillo de Eximita
+
+item.inolashite_gloves.name=Guantes de Inolashite
+item.inolashite_pendant.name=Colgante de Inolashite
+item.inolashite_ring.name=Anillo de Inolashite
+
+item.amordrine_gloves.name=Guantes de Amordrina
+item.amordrine_pendant.name=Colgante de Amordrina
+item.amordrine_ring.name=Anillo de Amordrina
+
+item.mithril_gloves.name=Guantes de Mithril
+item.mithril_pendant.name=Colgante de Mithril
+item.mithril_ring.name=Anillo de Mithril
+
+item.adamantine_gloves.name=Guantes de Adamantino
+item.adamantine_pendant.name=Colgante de Adamantino
+item.adamantine_ring.name=Anillo de Adamantino
+
+item.atlarus_gloves.name=Guantes de Atlarus
+item.atlarus_pendant.name=Colgante de Atlarus
+item.atlarus_ring.name=Anillo de Atlarus
+
+item.shadowSteel_gloves.name=Guantes de Acero Sombrío
+item.shadowSteel_pendant.name=Colgante de Acero Sombrío
+item.shadowSteel_ring.name=Anillo de Acero Sombrío
+
+item.blacksteel_gloves.name=Guantes de Acero Negro
+item.blacksteel_pendant.name=Colgante de Acero Negro
+item.blacksteel_ring.name=Anillo de Acero Negro
+
+item.tartarite_gloves.name=Guantes de Tartarita
+item.tartarite_pendant.name=Colgante de Tartarita
+item.tartarite_ring.name=Anillo de Tartarita
+
+item.vulcanite_gloves.name=Guantes de Vulcanita
+item.vulcanite_pendant.name=Colgante de Vulcanita
+item.vulcanite_ring.name=Anillo de Vulcanita
+
+item.desichalkos_gloves.name=Guantes de Desichalkos
+item.desichalkos_pendant.name=Colgante de Desichalkos
+item.desichalkos_ring.name=Anillo de Desichalkos
+
+item.ironwood_gloves.name=Guantes de Madera de Hierro
+item.steeleaf_gloves.name=Guantes de Hoja de Acero
+item.knightmetal_gloves.name=Guantes de Metal de Caballero
+item.fiery_gloves.name=Guantes Ígneos
+item.arctic_gloves.name=Guantes Árticos
+item.phantom_gloves.name=Guantes Fantasma
+item.yeti_gloves.name=Guantes de Yeti
+
+item.ironwood_ring.name=Anillo de Madera de Hierro
+item.ironwood_pendant.name=Colgante de Madera de Hierro
+
+item.steeleaf_ring.name=Anillo de Hoja de Acero
+item.steeleaf_pendant.name=Colgante de Hoja de Acero
+
+item.knightmetal_ring.name=Anillo de Metal de Caballero
+item.knightmetal_pendant.name=Colgante de Metal de Caballero
+
+item.fiery_ring.name=Anillo Ígneo
+item.fiery_pendant.name=Colgante Ígneo
+
+item.phantom_ring.name=Anillo Fantasma
+item.phantom_pendant.name=Colgante Fantasma
+
+### --- Hoja de Acero ---
+item.battleaxe.steeleaf.name=Hacha de Batalla de Hoja de Acero
+item.boomerang.steeleaf.name=Bumerán de Hoja de Acero
+item.flail.steeleaf.name=Mangual de Hoja de Acero
+item.halberd.steeleaf.name=Alabarda de Hoja de Acero
+item.katana.steeleaf.name=Katana de Hoja de Acero
+item.knife.steeleaf.name=Cuchillo de Hoja de Acero
+item.musketbayonet.steeleaf.name=Mosquete con Bayoneta de Hoja de Acero
+item.spear.steeleaf.name=Lanza de Hoja de Acero
+item.warhammer.steeleaf.name=Martillo de Guerra de Hoja de Acero
+
+### --- Madera de Hierro ---
+item.battleaxe.ironwood.name=Hacha de Batalla de Madera de Hierro
+item.boomerang.ironwood.name=Bumerán de Madera de Hierro
+item.flail.ironwood.name=Mangual de Madera de Hierro
+item.halberd.ironwood.name=Alabarda de Madera de Hierro
+item.katana.ironwood.name=Katana de Madera de Hierro
+item.knife.ironwood.name=Cuchillo de Madera de Hierro
+item.musketbayonet.ironwood.name=Mosquete con Bayoneta de Madera de Hierro
+item.spear.ironwood.name=Lanza de Madera de Hierro
+item.warhammer.ironwood.name=Martillo de Guerra de Madera de Hierro
+
+### --- Ígneo ---
+item.battleaxe.fiery.name=Hacha de Batalla Ígnea
+item.boomerang.fiery.name=Bumerán Ígneo
+item.flail.fiery.name=Mangual Ígneo
+item.halberd.fiery.name=Alabarda Ígnea
+item.katana.fiery.name=Katana Ígnea
+item.knife.fiery.name=Cuchillo Ígneo
+item.musketbayonet.fiery.name=Mosquete con Bayoneta Ígnea
+item.spear.fiery.name=Lanza Ígnea
+item.warhammer.fiery.name=Martillo de Guerra Ígneo
+
+### --- Metal de Caballero ---
+item.battleaxe.knightmetal.name=Hacha de Batalla de Metal de Caballero
+item.boomerang.knightmetal.name=Bumerán de Metal de Caballero
+item.flail.knightmetal.name=Mangual de Metal de Caballero
+item.halberd.knightmetal.name=Alabarda de Metal de Caballero
+item.katana.knightmetal.name=Katana de Metal de Caballero
+item.knife.knightmetal.name=Cuchillo de Metal de Caballero
+item.musketbayonet.knightmetal.name=Mosquete con Bayoneta de Metal de Caballero
+item.spear.knightmetal.name=Lanza de Metal de Caballero
+item.warhammer.knightmetal.name=Martillo de Guerra de Metal de Caballero
+
+### --- Madera de Mala Hierba ---
+item.battleaxe.weedwood.name=Hacha de Batalla de Madera de Mala Hierba
+item.boomerang.weedwood.name=Bumerán de Madera de Mala Hierba
+item.flail.weedwood.name=Mangual de Madera de Mala Hierba
+item.halberd.weedwood.name=Alabarda de Madera de Mala Hierba
+item.katana.weedwood.name=Katana de Madera de Mala Hierba
+item.knife.weedwood.name=Cuchillo de Madera de Mala Hierba
+item.musketbayonet.weedwood.name=Mosquete con Bayoneta de Madera de Mala Hierba
+item.spear.weedwood.name=Lanza de Madera de Mala Hierba
+item.warhammer.weedwood.name=Martillo de Guerra de Madera de Mala Hierba
+
+### --- Octina ---
+item.battleaxe.octine.name=Hacha de Batalla de Octina
+item.boomerang.octine.name=Bumerán de Octina
+item.flail.octine.name=Mangual de Octina
+item.halberd.octine.name=Alabarda de Octina
+item.katana.octine.name=Katana de Octina
+item.knife.octine.name=Cuchillo de Octina
+item.musketbayonet.octine.name=Mosquete con Bayoneta de Octina
+item.spear.octine.name=Lanza de Octina
+item.warhammer.octine.name=Martillo de Guerra de Octina
+
+### --- Hueso Viscoso ---
+item.battleaxe.slimybone.name=Hacha de Batalla de Hueso
+item.boomerang.slimybone.name=Bumerán de Hueso
+item.flail.slimybone.name=Mangual de Hueso
+item.halberd.slimybone.name=Alabarda de Hueso
+item.katana.slimybone.name=Katana de Hueso
+item.knife.slimybone.name=Cuchillo de Hueso
+item.musketbayonet.slimybone.name=Mosquete con Bayoneta de Hueso
+item.spear.slimybone.name=Lanza de Hueso
+item.warhammer.slimybone.name=Martillo de Guerra de Hueso
+
+### --- Valonita ---
+item.battleaxe.valonite.name=Hacha de Batalla de Valonita
+item.boomerang.valonite.name=Bumerán de Valonita
+item.flail.valonite.name=Mangual de Valonita
+item.halberd.valonite.name=Alabarda de Valonita
+item.katana.valonite.name=Katana de Valonita
+item.knife.valonite.name=Cuchillo de Valonita
+item.musketbayonet.valonite.name=Mosquete con Bayoneta de Valonita
+item.spear.valonite.name=Lanza de Valonita
+item.warhammer.valonite.name=Martillo de Guerra de Valonita
+
+
+### --- Cobre ---
+item.battleaxe.copper.name=Hacha de Batalla de Cobre
+item.boomerang.copper.name=Bumerán de Cobre
+item.flail.copper.name=Mangual de Cobre
+item.halberd.copper.name=Alabarda de Cobre
+item.katana.copper.name=Katana de Cobre
+item.knife.copper.name=Cuchillo de Cobre
+item.musketbayonet.copper.name=Mosquete con Bayoneta de Cobre
+item.spear.copper.name=Lanza de Cobre
+item.warhammer.copper.name=Martillo de Guerra de Cobre
+
+### --- Hierro Profundo ---
+item.battleaxe.deepiron.name=Hacha de Batalla de Hierro Profundo
+item.boomerang.deepiron.name=Bumerán de Hierro Profundo
+item.flail.deepiron.name=Mangual de Hierro Profundo
+item.halberd.deepiron.name=Alabarda de Hierro Profundo
+item.katana.deepiron.name=Katana de Hierro Profundo
+item.knife.deepiron.name=Cuchillo de Hierro Profundo
+item.musketbayonet.deepiron.name=Mosquete con Bayoneta de Hierro Profundo
+item.spear.deepiron.name=Lanza de Hierro Profundo
+item.warhammer.deepiron.name=Martillo de Guerra de Hierro Profundo
+
+### --- Desichalkos ---
+item.battleaxe.desichalkos.name=Hacha de Batalla de Desichalkos
+item.boomerang.desichalkos.name=Bumerán de Desichalkos
+item.flail.desichalkos.name=Mangual de Desichalkos
+item.halberd.desichalkos.name=Alabarda de Desichalkos
+item.katana.desichalkos.name=Katana de Desichalkos
+item.knife.desichalkos.name=Cuchillo de Desichalkos
+item.musketbayonet.desichalkos.name=Mosquete con Bayoneta de Desichalkos
+item.spear.desichalkos.name=Lanza de Desichalkos
+item.warhammer.desichalkos.name=Martillo de Guerra de Desichalkos
+
+### --- Latón ---
+item.battleaxe.brass.name=Hacha de Batalla de Latón
+item.boomerang.brass.name=Bumerán de Latón
+item.flail.brass.name=Mangual de Latón
+item.halberd.brass.name=Alabarda de Latón
+item.katana.brass.name=Katana de Latón
+item.knife.brass.name=Cuchillo de Latón
+item.musketbayonet.brass.name=Mosquete con Bayoneta de Latón
+item.spear.brass.name=Lanza de Latón
+item.warhammer.brass.name=Martillo de Guerra de Latón
+
+### --- Bronce ---
+item.battleaxe.bronze.name=Hacha de Batalla de Bronce
+item.boomerang.bronze.name=Bumerán de Bronce
+item.flail.bronze.name=Mangual de Bronce
+item.halberd.bronze.name=Alabarda de Bronce
+item.katana.bronze.name=Katana de Bronce
+item.knife.bronze.name=Cuchillo de Bronce
+item.musketbayonet.bronze.name=Mosquete con Bayoneta de Bronce
+item.spear.bronze.name=Lanza de Bronce
+item.warhammer.bronze.name=Martillo de Guerra de Bronce
+
+### --- Electro ---
+item.battleaxe.electrum.name=Hacha de Batalla de Electro
+item.boomerang.electrum.name=Bumerán de Electro
+item.flail.electrum.name=Mangual de Electro
+item.halberd.electrum.name=Alabarda de Electro
+item.katana.electrum.name=Katana de Electro
+item.knife.electrum.name=Cuchillo de Electro
+item.musketbayonet.electrum.name=Mosquete con Bayoneta de Electro
+item.spear.electrum.name=Lanza de Electro
+item.warhammer.electrum.name=Martillo de Guerra de Electro
+
+### --- Prometeo ---
+item.battleaxe.prometheum.name=Hacha de Batalla de Prometeo
+item.boomerang.prometheum.name=Bumerán de Prometeo
+item.flail.prometheum.name=Mangual de Prometeo
+item.halberd.prometheum.name=Alabarda de Prometeo
+item.katana.prometheum.name=Katana de Prometeo
+item.knife.prometheum.name=Cuchillo de Prometeo
+item.musketbayonet.prometheum.name=Mosquete con Bayoneta de Prometeo
+item.spear.prometheum.name=Lanza de Prometeo
+item.warhammer.prometheum.name=Martillo de Guerra de Prometeo
+
+### --- Haderoth ---
+item.battleaxe.haderoth.name=Hacha de Batalla de Haderoth
+item.boomerang.haderoth.name=Bumerán de Haderoth
+item.flail.haderoth.name=Mangual de Haderoth
+item.halberd.haderoth.name=Alabarda de Haderoth
+item.katana.haderoth.name=Katana de Haderoth
+item.knife.haderoth.name=Cuchillo de Haderoth
+item.musketbayonet.haderoth.name=Mosquete con Bayoneta de Haderoth
+item.spear.haderoth.name=Lanza de Haderoth
+item.warhammer.haderoth.name=Martillo de Guerra de Haderoth
+
+### --- Mercurio ---
+item.battleaxe.quicksilver.name=Hacha de Batalla de Mercurio
+item.boomerang.quicksilver.name=Bumerán de Mercurio
+item.flail.quicksilver.name=Mangual de Mercurio
+item.halberd.quicksilver.name=Alabarda de Mercurio
+item.katana.quicksilver.name=Katana de Mercurio
+item.knife.quicksilver.name=Cuchillo de Mercurio
+item.musketbayonet.quicksilver.name=Mosquete con Bayoneta de Mercurio
+item.spear.quicksilver.name=Lanza de Mercurio
+item.warhammer.quicksilver.name=Martillo de Guerra de Mercurio
+
+### --- Plata ---
+item.battleaxe.silver.name=Hacha de Batalla de Plata
+item.boomerang.silver.name=Bumerán de Plata
+item.flail.silver.name=Mangual de Plata
+item.halberd.silver.name=Alabarda de Plata
+item.katana.silver.name=Katana de Plata
+item.knife.silver.name=Cuchillo de Plata
+item.musketbayonet.silver.name=Mosquete con Bayoneta de Plata
+item.spear.silver.name=Lanza de Plata
+item.warhammer.silver.name=Martillo de Guerra de Plata
+
+### --- Acero ---
+item.battleaxe.steel.name=Hacha de Batalla de Acero
+item.boomerang.steel.name=Bumerán de Acero
+item.flail.steel.name=Mangual de Acero
+item.halberd.steel.name=Alabarda de Acero
+item.katana.steel.name=Katana de Acero
+item.knife.steel.name=Cuchillo de Acero
+item.musketbayonet.steel.name=Mosquete con Bayoneta de Acero
+item.spear.steel.name=Lanza de Acero
+item.warhammer.steel.name=Martillo de Guerra de Acero
+
+### --- Acero de Damasco ---
+item.battleaxe.damascussteel.name=Hacha de Batalla de Acero de Damasco
+item.boomerang.damascussteel.name=Bumerán de Acero de Damasco
+item.flail.damascussteel.name=Mangual de Acero de Damasco
+item.halberd.damascussteel.name=Alabarda de Acero de Damasco
+item.katana.damascussteel.name=Katana de Acero de Damasco
+item.knife.damascussteel.name=Cuchillo de Acero de Damasco
+item.musketbayonet.damascussteel.name=Mosquete con Bayoneta de Acero de Damasco
+item.spear.damascussteel.name=Lanza de Acero de Damasco
+item.warhammer.damascussteel.name=Martillo de Guerra de Acero de Damasco
+
+### --- Angmallen ---
+item.battleaxe.angmallen.name=Hacha de Batalla de Angmallen
+item.boomerang.angmallen.name=Bumerán de Angmallen
+item.flail.angmallen.name=Mangual de Angmallen
+item.halberd.angmallen.name=Alabarda de Angmallen
+item.katana.angmallen.name=Katana de Angmallen
+item.knife.angmallen.name=Cuchillo de Angmallen
+item.musketbayonet.angmallen.name=Mosquete con Bayoneta de Angmallen
+item.spear.angmallen.name=Lanza de Angmallen
+item.warhammer.angmallen.name=Martillo de Guerra de Angmallen
+
+### --- Hepatizon ---
+item.battleaxe.hepatizon.name=Hacha de Batalla de Hepatizon
+item.boomerang.hepatizon.name=Bumerán de Hepatizon
+item.flail.hepatizon.name=Mangual de Hepatizon
+item.halberd.hepatizon.name=Alabarda de Hepatizon
+item.katana.hepatizon.name=Katana de Hepatizon
+item.knife.hepatizon.name=Cuchillo de Hepatizon
+item.musketbayonet.hepatizon.name=Mosquete con Bayoneta de Hepatizon
+item.spear.hepatizon.name=Lanza de Hepatizon
+item.warhammer.hepatizon.name=Martillo de Guerra de Hepatizon
+
+### --- Inolashite ---
+item.battleaxe.inolashite.name=Hacha de Batalla de Inolashite
+item.boomerang.inolashite.name=Bumerán de Inolashite
+item.flail.inolashite.name=Mangual de Inolashite
+item.halberd.inolashite.name=Alabarda de Inolashite
+item.katana.inolashite.name=Katana de Inolashite
+item.knife.inolashite.name=Cuchillo de Inolashite
+item.musketbayonet.inolashite.name=Mosquete con Bayoneta de Inolashite
+item.spear.inolashite.name=Lanza de Inolashite
+item.warhammer.inolashite.name=Martillo de Guerra de Inolashite
+
+### --- Amordrina ---
+item.battleaxe.amordrine.name=Hacha de Batalla de Amordrina
+item.boomerang.amordrine.name=Bumerán de Amordrina
+item.flail.amordrine.name=Mangual de Amordrina
+item.halberd.amordrine.name=Alabarda de Amordrina
+item.katana.amordrine.name=Katana de Amordrina
+item.knife.amordrine.name=Cuchillo de Amordrina
+item.musketbayonet.amordrine.name=Mosquete con Bayoneta de Amordrina
+item.spear.amordrine.name=Lanza de Amordrina
+item.warhammer.amordrine.name=Martillo de Guerra de Amordrina
+
+### --- Mithril ---
+item.battleaxe.mithril.name=Hacha de Batalla de Mithril
+item.boomerang.mithril.name=Bumerán de Mithril
+item.flail.mithril.name=Mangual de Mithril
+item.halberd.mithril.name=Alabarda de Mithril
+item.katana.mithril.name=Katana de Mithril
+item.knife.mithril.name=Cuchillo de Mithril
+item.musketbayonet.mithril.name=Mosquete con Bayoneta de Mithril
+item.spear.mithril.name=Lanza de Mithril
+item.warhammer.mithril.name=Martillo de Guerra de Mithril
+
+### --- Adamantino ---
+item.battleaxe.adamantine.name=Hacha de Batalla de Adamantino
+item.boomerang.adamantine.name=Bumerán de Adamantino
+item.flail.adamantine.name=Mangual de Adamantino
+item.halberd.adamantine.name=Alabarda de Adamantino
+item.katana.adamantine.name=Katana de Adamantino
+item.knife.adamantine.name=Cuchillo de Adamantino
+item.musketbayonet.adamantine.name=Mosquete con Bayoneta de Adamantino
+item.spear.adamantine.name=Lanza de Adamantino
+item.warhammer.adamantine.name=Martillo de Guerra de Adamantino
+
+### --- Atlarus ---
+item.battleaxe.atlarus.name=Hacha de Batalla de Atlarus
+item.boomerang.atlarus.name=Bumerán de Atlarus
+item.flail.atlarus.name=Mangual de Atlarus
+item.halberd.atlarus.name=Alabarda de Atlarus
+item.katana.atlarus.name=Katana de Atlarus
+item.knife.atlarus.name=Cuchillo de Atlarus
+item.musketbayonet.atlarus.name=Mosquete con Bayoneta de Atlarus
+item.spear.atlarus.name=Lanza de Atlarus
+item.warhammer.atlarus.name=Martillo de Guerra de Atlarus
+
+### --- Acero Sombrío ---
+item.battleaxe.shadowsteel.name=Hacha de Batalla de Acero Sombrío
+item.boomerang.shadowsteel.name=Bumerán de Acero Sombrío
+item.flail.shadowsteel.name=Mangual de Acero Sombrío
+item.halberd.shadowsteel.name=Alabarda de Acero Sombrío
+item.katana.shadowsteel.name=Katana de Acero Sombrío
+item.knife.shadowsteel.name=Cuchillo de Acero Sombrío
+item.musketbayonet.shadowsteel.name=Mosquete con Bayoneta de Acero Sombrío
+item.spear.shadowsteel.name=Lanza de Acero Sombrío
+item.warhammer.shadowsteel.name=Martillo de Guerra de Acero Sombrío
+
+### --- Acero Negro ---
+item.battleaxe.blacksteel.name=Hacha de Batalla de Acero Negro
+item.boomerang.blacksteel.name=Bumerán de Acero Negro
+item.flail.blacksteel.name=Mangual de Acero Negro
+item.halberd.blacksteel.name=Alabarda de Acero Negro
+item.katana.blacksteel.name=Katana de Acero Negro
+item.knife.blacksteel.name=Cuchillo de Acero Negro
+item.musketbayonet.blacksteel.name=Mosquete con Bayoneta de Acero Negro
+item.spear.blacksteel.name=Lanza de Acero Negro
+item.warhammer.blacksteel.name=Martillo de Guerra de Acero Negro
+
+### --- Tartarita ---
+item.battleaxe.tartarite.name=Hacha de Batalla de Tartarita
+item.boomerang.tartarite.name=Bumerán de Tartarita
+item.flail.tartarite.name=Mangual de Tartarita
+item.halberd.tartarite.name=Alabarda de Tartarita
+item.katana.tartarite.name=Katana de Tartarita
+item.knife.tartarite.name=Cuchillo de Tartarita
+item.musketbayonet.tartarite.name=Mosquete con Bayoneta de Tartarita
+item.spear.tartarite.name=Lanza de Tartarita
+item.warhammer.tartarite.name=Martillo de Guerra de Tartarita
+
+### --- Vulcanita ---
+item.battleaxe.vulcanite.name=Hacha de Batalla de Vulcanita
+item.boomerang.vulcanite.name=Bumerán de Vulcanita
+item.flail.vulcanite.name=Mangual de Vulcanita
+item.halberd.vulcanite.name=Alabarda de Vulcanita
+item.katana.vulcanite.name=Katana de Vulcanita
+item.knife.vulcanite.name=Cuchillo de Vulcanita
+item.musketbayonet.vulcanite.name=Mosquete con Bayoneta de Vulcanita
+item.spear.vulcanite.name=Lanza de Vulcanita
+item.warhammer.vulcanite.name=Martillo de Guerra de Vulcanita
+
+### --- Celenegil ---
+item.battleaxe.celenegil.name=Hacha de Batalla de Celenegil
+item.boomerang.celenegil.name=Bumerán de Celenegil
+item.flail.celenegil.name=Mangual de Celenegil
+item.halberd.celenegil.name=Alabarda de Celenegil
+item.katana.celenegil.name=Katana de Celenegil
+item.knife.celenegil.name=Cuchillo de Celenegil
+item.musketbayonet.celenegil.name=Mosquete con Bayoneta de Celenegil
+item.spear.celenegil.name=Lanza de Celenegil
+item.warhammer.celenegil.name=Martillo de Guerra de Celenegil
+
+### --- Sanguinita ---
+item.battleaxe.sanguinite.name=Hacha de Batalla de Sanguinita
+item.boomerang.sanguinite.name=Bumerán de Sanguinita
+item.flail.sanguinite.name=Mangual de Sanguinita
+item.halberd.sanguinite.name=Alabarda de Sanguinita
+item.katana.sanguinite.name=Katana de Sanguinita
+item.knife.sanguinite.name=Cuchillo de Sanguinita
+item.musketbayonet.sanguinite.name=Mosquete con Bayoneta de Sanguinita
+item.spear.sanguinite.name=Lanza de Sanguinita
+item.warhammer.sanguinite.name=Martillo de Guerra de Sanguinita
+
+### --- Kalendrite ---
+item.battleaxe.kalendrite.name=Hacha de Batalla de Kalendrite
+item.boomerang.kalendrite.name=Bumerán de Kalendrite
+item.flail.kalendrite.name=Mangual de Kalendrite
+item.halberd.kalendrite.name=Alabarda de Kalendrite
+item.katana.kalendrite.name=Katana de Kalendrite
+item.knife.kalendrite.name=Cuchillo de Kalendrite
+item.musketbayonet.kalendrite.name=Mosquete con Bayoneta de Kalendrite
+item.spear.kalendrite.name=Lanza de Kalendrite
+item.warhammer.kalendrite.name=Martillo de Guerra de Kalendrite
+
+### --- Vyroxeres ---
+item.battleaxe.vyroxeres.name=Hacha de Batalla de Vyroxeres
+item.boomerang.vyroxeres.name=Bumerán de Vyroxeres
+item.flail.vyroxeres.name=Mangual de Vyroxeres
+item.halberd.vyroxeres.name=Alabarda de Vyroxeres
+item.katana.vyroxeres.name=Katana de Vyroxeres
+item.knife.vyroxeres.name=Cuchillo de Vyroxeres
+item.musketbayonet.vyroxeres.name=Mosquete con Bayoneta de Vyroxeres
+item.spear.vyroxeres.name=Lanza de Vyroxeres
+item.warhammer.vyroxeres.name=Martillo de Guerra de Vyroxeres
+
+### --- Ceruclase ---
+item.battleaxe.ceruclase.name=Hacha de Batalla de Ceruclase
+item.boomerang.ceruclase.name=Bumerán de Ceruclase
+item.flail.ceruclase.name=Mangual de Ceruclase
+item.halberd.ceruclase.name=Alabarda de Ceruclase
+item.katana.ceruclase.name=Katana de Ceruclase
+item.knife.ceruclase.name=Cuchillo de Ceruclase
+item.musketbayonet.ceruclase.name=Mosquete con Bayoneta de Ceruclase
+item.spear.ceruclase.name=Lanza de Ceruclase
+item.warhammer.ceruclase.name=Martillo de Guerra de Ceruclase
+
+### --- Oureclase ---
+item.battleaxe.oureclase.name=Hacha de Batalla de Oureclase
+item.boomerang.oureclase.name=Bumerán de Oureclase
+item.flail.oureclase.name=Mangual de Oureclase
+item.halberd.oureclase.name=Alabarda de Oureclase
+item.katana.oureclase.name=Katana de Oureclase
+item.knife.oureclase.name=Cuchillo de Oureclase
+item.musketbayonet.oureclase.name=Mosquete con Bayoneta de Oureclase
+item.spear.oureclase.name=Lanza de Oureclase
+item.warhammer.oureclase.name=Martillo de Guerra de Oureclase
+
+### --- Oricalco ---
+item.battleaxe.orichalcum.name=Hacha de Batalla de Oricalco
+item.boomerang.orichalcum.name=Bumerán de Oricalco
+item.flail.orichalcum.name=Mangual de Oricalco
+item.halberd.orichalcum.name=Alabarda de Oricalco
+item.katana.orichalcum.name=Katana de Oricalco
+item.knife.orichalcum.name=Cuchillo de Oricalco
+item.musketbayonet.orichalcum.name=Mosquete con Bayoneta de Oricalco
+item.spear.orichalcum.name=Lanza de Oricalco
+item.warhammer.orichalcum.name=Martillo de Guerra de Oricalco
+
+### --- Ignatius ---
+item.battleaxe.ignatius.name=Hacha de Batalla de Ignatius
+item.boomerang.ignatius.name=Bumerán de Ignatius
+item.flail.ignatius.name=Mangual de Ignatius
+item.halberd.ignatius.name=Alabarda de Ignatius
+item.katana.ignatius.name=Katana de Ignatius
+item.knife.ignatius.name=Cuchillo de Ignatius
+item.musketbayonet.ignatius.name=Mosquete con Bayoneta de Ignatius
+item.spear.ignatius.name=Lanza de Ignatius
+item.warhammer.ignatius.name=Martillo de Guerra de Ignatius
+
+### --- Midasio ---
+item.battleaxe.midasium.name=Hacha de Batalla de Midasio
+item.boomerang.midasium.name=Bumerán de Midasio
+item.flail.midasium.name=Mangual de Midasio
+item.halberd.midasium.name=Alabarda de Midasio
+item.katana.midasium.name=Katana de Midasio
+item.knife.midasium.name=Cuchillo de Midasio
+item.musketbayonet.midasium.name=Mosquete con Bayoneta de Midasio
+item.spear.midasium.name=Lanza de Midasio
+item.warhammer.midasium.name=Martillo de Guerra de Midasio
+
+### --- Carmot ---
+item.battleaxe.carmot.name=Hacha de Batalla de Carmot
+item.boomerang.carmot.name=Bumerán de Carmot
+item.flail.carmot.name=Mangual de Carmot
+item.halberd.carmot.name=Alabarda de Carmot
+item.katana.carmot.name=Katana de Carmot
+item.knife.carmot.name=Cuchillo de Carmot
+item.musketbayonet.carmot.name=Mosquete con Bayoneta de Carmot
+item.spear.carmot.name=Lanza de Carmot
+item.warhammer.carmot.name=Martillo de Guerra de Carmot
+
+### --- Plata Astral ---
+item.battleaxe.astralsilver.name=Hacha de Batalla de Plata Astral
+item.boomerang.astralsilver.name=Bumerán de Plata Astral
+item.flail.astralsilver.name=Mangual de Plata Astral
+item.halberd.astralsilver.name=Alabarda de Plata Astral
+item.katana.astralsilver.name=Katana de Plata Astral
+item.knife.astralsilver.name=Cuchillo de Plata Astral
+item.musketbayonet.astralsilver.name=Mosquete con Bayoneta de Plata Astral
+item.spear.astralsilver.name=Lanza de Plata Astral
+item.warhammer.astralsilver.name=Martillo de Guerra de Plata Astral
+
+### --- Platino ---
+item.battleaxe.platinum.name=Hacha de Batalla de Platino
+item.boomerang.platinum.name=Bumerán de Platino
+item.flail.platinum.name=Mangual de Platino
+item.halberd.platinum.name=Alabarda de Platino
+item.katana.platinum.name=Katana de Platino
+item.knife.platinum.name=Cuchillo de Platino
+item.musketbayonet.platinum.name=Mosquete con Bayoneta de Platino
+item.spear.platinum.name=Lanza de Platino
+item.warhammer.platinum.name=Martillo de Guerra de Platino
+
+### --- Hierro Sombrío ---
+item.battleaxe.shadowiron.name=Hacha de Batalla de Hierro Sombrío
+item.boomerang.shadowiron.name=Bumerán de Hierro Sombrío
+item.flail.shadowiron.name=Mangual de Hierro Sombrío
+item.halberd.shadowiron.name=Alabarda de Hierro Sombrío
+item.katana.shadowiron.name=Katana de Hierro Sombrío
+item.knife.shadowiron.name=Cuchillo de Hierro Sombrío
+item.musketbayonet.shadowiron.name=Mosquete con Bayoneta de Hierro Sombrío
+item.spear.shadowiron.name=Lanza de Hierro Sombrío
+item.warhammer.shadowiron.name=Martillo de Guerra de Hierro Sombrío
+
+### --- Eximita ---
+item.battleaxe.eximite.name=Hacha de Batalla de Eximita
+item.boomerang.eximite.name=Bumerán de Eximita
+item.flail.eximite.name=Mangual de Eximita
+item.halberd.eximite.name=Alabarda de Eximita
+item.katana.eximite.name=Katana de Eximita
+item.knife.eximite.name=Cuchillo de Eximita
+item.musketbayonet.eximite.name=Mosquete con Bayoneta de Eximita
+item.spear.eximite.name=Lanza de Eximita
+item.warhammer.eximite.name=Martillo de Guerra de Eximita
+
+### --- Jade ---
+item.battleaxe.jade.name=Hacha de Batalla de Jade
+item.boomerang.jade.name=Bumerán de Jade
+item.flail.jade.name=Mangual de Jade
+item.halberd.jade.name=Alabarda de Jade
+item.katana.jade.name=Katana de Jade
+item.knife.jade.name=Cuchillo de Jade
+item.musketbayonet.jade.name=Mosquete con Bayoneta de Jade
+item.spear.jade.name=Lanza de Jade
+item.warhammer.jade.name=Martillo de Guerra de Jade
+
+#Bloques
+tile.blockGoldPile.name=Pila de Oro
+
+# Entidades
+entity.junction.EntityGoblin.name=Goblin
+entity.junction.EntityLilSludge.name=Pequeño Limo
+entity.junction.EntityUnburied.name=Desenterrado
+entity.junction.EntityPingu.name=Penghoul
+entity.junction.EntityBanshee.name=Banshee
+entity.junction.EntityCyclops.name=Cíclope
+entity.junction.EntitySiren.name=Sirena
+entity.junction.EntityHippocampus.name=Hipocampo
+entity.junction.EntityTroll.name=Trol
+entity.junction.EntityDeathWorm.name=Gusano de la Muerte

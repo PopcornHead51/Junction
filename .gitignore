@@ -1,0 +1,24 @@
+# Gradle
+.gradle/
+build/
+out/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Minecraft dev environment
+run/
+runs/
+logs/
+crash-reports/
+eclipse/
+bin/
+deps/
+
+# Mod dev extras
+*.log
+.DS_Store

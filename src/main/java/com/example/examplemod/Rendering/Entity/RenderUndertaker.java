@@ -1,0 +1,64 @@
+package com.example.examplemod.Rendering.Entity;
+
+import com.example.examplemod.entities.EntityUndertaker ;
+import com.example.examplemod.mcCode.LightingUtil;
+import net.minecraft.client.model.ModelBase;
+import net.minecraft.client.renderer.entity.RenderLiving;
+import net.minecraft.entity.Entity;
+import net.minecraft.entity.EntityLivingBase;
+import net.minecraft.util.ResourceLocation;
+import org.lwjgl.opengl.GL11;
+
+public class RenderUndertaker extends RenderLiving {
+
+    protected ResourceLocation UnderTakerTexture ;
+    protected ResourceLocation eyeTexture = new ResourceLocation("examplemod:textures/mob/undertaker_eyes.png") ;
+
+    public RenderUndertaker(ModelBase modelBase, float shadowSize) {
+        super(modelBase, shadowSize);
+        setEntityTexture();
+        setRenderPassModel(new ModelUndertaker());
+    }
+
+
+
+    @Override
+    protected void preRenderCallback(EntityLivingBase entity, float f) {
+
+        preRenderCallbackUnderTaker((EntityUndertaker)entity, f);
+
+    }
+
+    protected void preRenderCallbackUnderTaker(EntityUndertaker UnderTaker, float f) {}
+
+    protected int setSwampHagEyeBrightness(EntityUndertaker entity, int pass, float partialTickTime) {
+        if (pass == 1) {
+            bindTexture(eyeTexture);
+            GL11.glEnable(GL11.GL_BLEND);
+            GL11.glBlendFunc(GL11.GL_ONE, GL11.GL_ONE);
+            LightingUtil.INSTANCE.setLighting(255);
+            GL11.glColor4f(1.0F, 1.0F, 1.0F, 1.0F);
+            return 1;
+        } else if (pass == 2) {
+            LightingUtil.INSTANCE.revert();
+            GL11.glDisable(GL11.GL_BLEND);
+        }
+
+        return -1;
+    }
+
+    protected int shouldRenderPass(EntityLivingBase entity, int pass, float partialTickTime) {
+        return setSwampHagEyeBrightness((EntityUndertaker) entity, pass, partialTickTime);
+    }
+
+    protected void setEntityTexture() {
+
+        UnderTakerTexture = new ResourceLocation("examplemod:textures/mob/undertaker.png") ;
+
+    }
+
+    @Override
+    protected ResourceLocation getEntityTexture(Entity p_110775_1_) {
+        return UnderTakerTexture;
+    }
+}

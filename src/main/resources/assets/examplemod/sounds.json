@@ -1,0 +1,917 @@
+{
+  "unburied.ambient": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:unburied/ambient"
+    ]
+  },
+  "unburied.death": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:unburied/death"
+    ]
+  },
+  "unburied.hurt": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:unburied/hurt"
+    ]
+  },
+  "sign.hitsound": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:sign/hitsound"
+    ]
+  },
+  "pingu.ambient": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:pingu/ambient0",
+      "examplemod:pingu/ambient1"
+    ]
+  },
+  "pingu.death": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:pingu/death"
+    ]
+  },
+  "pingu.hurt": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:pingu/hurt"
+    ]
+  },
+  "sludgeling.ambient": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:sludgeling/ambient"
+    ]
+  },
+  "sludgeling.death": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:sludgeling/death"
+    ]
+  },
+  "sludgeling.hurt": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:sludgeling/hurt"
+    ]
+  },
+  "weta.ambient": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:weta/ambient"
+    ]
+  },
+  "weta.death": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:weta/death"
+    ]
+  },
+  "weta.hurt": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:weta/hurt"
+    ]
+  },
+  "scarecrow.ambient": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:scarecrow/ambient1",
+      "examplemod:scarecrow/ambient2",
+      "examplemod:scarecrow/ambient0"
+    ]
+  },
+  "scarecrow.death": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:scarecrow/death0",
+      "examplemod:scarecrow/death1"
+    ]
+  },
+  "scarecrow.hurt": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:scarecrow/hurt"
+    ]
+  },
+  "scarecrow.scythe": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:scarecrow/scythe"
+    ]
+  },
+  "scarecrow.spin": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:scarecrow/spin"
+    ]
+  },
+  "Banshee.ambient": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:Banshee/ambient"
+    ]
+  },
+  "Banshee.death": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:Banshee/death"
+    ]
+  },
+  "Banshee.hurt": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:Banshee/hurt"
+    ]
+  },
+  "Banshee.attack": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:Banshee/attack"
+    ]
+  },
+  "Brotha.ambient": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:brotha/monkey1",
+      "examplemod:brotha/monkey2"
+    ]
+  },
+  "Foglet.ambient": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:Foglet/ambient"
+    ]
+  },
+  "Foglet.death": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:Foglet/death"
+    ]
+  },
+  "Foglet.hurt": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:Foglet/hurt"
+    ]
+  },
+  "DemonEye.death": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:DemonEye/NPC_Killed_1",
+      "examplemod:DemonEye/NPC_Killed_13"
+    ]
+  },
+  "DemonEye.hurt": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:DemonEye/NPC_Hit_1",
+      "examplemod:DemonEye/NPC_Hit_13"
+    ]
+  },
+  "Gorilla.ambient": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:Gorilla/gorilla_idle_0",
+      "examplemod:Gorilla/gorilla_idle_1",
+      "examplemod:Gorilla/gorilla_idle_2"
+    ]
+  },
+  "Gorilla.hurt": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:Gorilla/gorilla_hurt_0",
+      "examplemod:Gorilla/gorilla_hurt_1",
+      "examplemod:Gorilla/gorilla_hurt_2"
+    ]
+  },
+  "EoC.dash": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:DemonEye/eocdash"
+    ]
+  },
+  "Cloud": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:Cloud"
+    ]
+  },
+  "CYCLOPS_BLINDED": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:Cyclops/cyclops_blinded"
+    ]
+  },
+  "CYCLOPS_BITE": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:Cyclops/cyclops_bite"
+    ]
+  },
+  "CYCLOPS_IDLE": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:Cyclops/cyclops_idle"
+    ]
+  },
+  "CYCLOPS_HURT": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:Cyclops/cyclops_hurt_0",
+      "examplemod:Cyclops/cyclops_hurt_1"
+    ]
+  },
+  "CYCLOPS_DIE": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:Cyclops/cyclops_blinded"
+    ]
+  },
+  "CYCLOPS_SWIPE": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:Cyclops/cyclops_swipe"
+    ]
+  },
+  "goldBreak": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:goldPile/gold_pile_break"
+    ]
+  },
+  "goldStep": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:goldPile/gold_pile_step"
+    ]
+  },
+  "ENTITY_BONEWORM_AMBIENT": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:boneworm/ambient"
+    ]
+  },
+  "ENTITY_BONEWORM_HURT": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:boneworm/hurt"
+    ]
+  },
+  "ENTITY_BONEWORM_DEATH": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:boneworm/death"
+    ]
+  },
+  "ENTITY_BONEWORM_BURROW": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:boneworm/burrow"
+    ]
+  },
+  "GORGON_IDLE": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:Gorgon/gorgon_idle_0",
+      "examplemod:Gorgon/gorgon_idle_1",
+      "examplemod:Gorgon/gorgon_idle_2"
+    ]
+  },
+  "GORGON_PETRIFY": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:Gorgon/gorgon_petrify"
+    ]
+  },
+  "GORGON_TURN_TO_STONE": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:Gorgon/gorgon_petrify"
+    ]
+  },
+  "GORGON_DIE": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:Gorgon/gorgon_die"
+    ]
+  },
+  "GORGON_ATTACK": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:Gorgon/gorgon_attack"
+    ]
+  },
+  "GORGON_HURT": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:Gorgon/gorgon_hurt_0",
+      "examplemod:Gorgon/gorgon_hurt_1"
+    ]
+  },
+  "NAGA_ATTACK": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:siren/naga_attack"
+    ]
+  },
+  "SIREN_SONG": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:siren/siren_song"
+    ]
+  },
+  "NAGA_IDLE": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:siren/naga_idle"
+    ]
+  },
+  "MERMAID_IDLE": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:siren/mermaid_idle_0",
+      "examplemod:siren/mermaid_idle_1",
+      "examplemod:siren/mermaid_idle_2",
+      "examplemod:siren/mermaid_idle_3",
+      "examplemod:siren/mermaid_idle_4"
+    ]
+  },
+  "NAGA_HURT": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:siren/naga_hurt_0",
+      "examplemod:siren/naga_hurt_1"
+    ]
+  },
+  "MERMAID_HURT": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:siren/mermaid_hurt_0",
+      "examplemod:siren/mermaid_hurt_1"
+    ]
+  },
+  "MERMAID_DIE": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:siren/mermaid_die"
+    ]
+  },
+  "NAGA_DIE": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:siren/naga_die"
+    ]
+  },
+  "HIPPO_DIE": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:hippo/hippocampus_die"
+    ]
+  },
+  "HIPPO_HURT": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:hippo/hippocampus_hurt_0",
+      "examplemod:hippo/hippocampus_hurt_1",
+      "examplemod:hippo/hippocampus_hurt_2"
+    ]
+  },
+  "HIPPO_IDLE": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:hippo/hippocampus_idle_0",
+      "examplemod:hippo/hippocampus_idle_1",
+      "examplemod:hippo/hippocampus_idle_2",
+      "examplemod:hippo/hippocampus_idle_3"
+    ]
+  },
+  "HIPPOGRYPH_IDLE": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:hippo/hippogryph_idle_0",
+      "examplemod:hippo/hippogryph_idle_1",
+      "examplemod:hippo/hippogryph_idle_2"
+    ]
+  },
+  "HIPPOGRYPH_HURT": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:hippo/hippogryph_hurt_0",
+      "examplemod:hippo/hippogryph_hurt_1"
+    ]
+  },
+  "HIPPOGRYPH_DIE": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:hippo/hippogryph_die"
+    ]
+  },
+  "wendigo_ambient": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:wendigo/ambient",
+      "examplemod:wendigo/ambient0",
+      "examplemod:wendigo/ambient1",
+      "examplemod:wendigo/ambient2"
+    ]
+  },
+  "wendigo_attack": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:wendigo/attack"
+    ]
+  },
+  "wendigo_death": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:wendigo/death"
+    ]
+  },
+  "wendigo_hurt": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:wendigo/hurt"
+    ]
+  },
+  "TROLL_DIE": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:Troll/troll_die"
+    ]
+  },
+  "TROLL_HURT": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:Troll/troll_hurt_0",
+      "examplemod:Troll/troll_hurt_1"
+    ]
+  },
+  "TROLL_IDLE": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:Troll/troll_idle_0",
+      "examplemod:Troll/troll_idle_1"
+    ]
+  },
+  "TROLL_ROAR": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:Troll/troll_roar"
+    ]
+  },
+  "TROLL_STONE": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:Troll/troll_stone"
+    ]
+  },
+  "ENTITY_PLAYER_ATTACK_SWEEP": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:Troll/ENTITY_PLAYER_ATTACK_SWEEP"
+    ]
+  },
+  "DEATHWORM_ATTACK": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:deathworm/deathworm_attack_0",
+      "examplemod:deathworm/deathworm_attack_1"
+    ]
+  },
+  "DEATHWORM_DIE": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:deathworm/deathworm_die"
+    ]
+  },
+  "DEATHWORM_GIANT_ATTACK": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:deathworm/deathworm_giant_attack_0",
+      "examplemod:deathworm/deathworm_giant_attack_1"
+    ]
+  },
+  "DEATHWORM_GIANT_DIE": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:deathworm/deathworm_giant_die"
+    ]
+  },
+  "DEATHWORM_GIANT_HURT": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:deathworm/deathworm_giant_hurt_0",
+      "examplemod:deathworm/deathworm_giant_hurt_1"
+    ]
+  },
+  "DEATHWORM_GIANT_IDLE": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:deathworm/deathworm_giant_idle_0",
+      "examplemod:deathworm/deathworm_giant_idle_1"
+    ]
+  },
+  "DEATHWORM_HURT": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:deathworm/deathworm_hurt_0",
+      "examplemod:deathworm/deathworm_hurt_1"
+    ]
+  },
+  "DEATHWORM_IDLE": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:deathworm/deathworm_idle_0",
+      "examplemod:deathworm/deathworm_idle_1"
+    ]
+  },
+  "SEA_SERPENT_BITE": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:seaserpent/sea_serpent_bite"
+    ]
+  },
+  "SEA_SERPENT_BREATH": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:seaserpent/sea_serpent_breath"
+    ]
+  },
+  "SEA_SERPENT_DIE": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:seaserpent/sea_serpent_die"
+    ]
+  },
+  "SEA_SERPENT_HURT": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:seaserpent/sea_serpent_hurt_0",
+      "examplemod:seaserpent/sea_serpent_hurt_1",
+      "examplemod:seaserpent/sea_serpent_hurt_2"
+    ]
+  },
+  "SEA_SERPENT_IDLE": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:seaserpent/sea_serpent_idle_0",
+      "examplemod:seaserpent/sea_serpent_idle_1"
+    ]
+  },
+  "SEA_SERPENT_ROAR": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:seaserpent/sea_serpent_roar"
+    ]
+  },
+  "SEA_SERPENT_SPLASH": {
+    "category": "neutral",
+    "sounds": [
+      "examplemod:seaserpent/sea_serpent_splash"
+    ]
+  },
+  "firedragon_breathe": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:firedragon/firedragon_breathe"
+    ]
+  },
+  "firedragon_child_idle": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:firedragon/firedragon_child_idle_0",
+      "examplemod:firedragon/firedragon_child_idle_1",
+      "examplemod:firedragon/firedragon_child_idle_2"
+    ]
+  },
+  "firedragon_child_hurt": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:firedragon/firedragon_child_hurt_0",
+      "examplemod:firedragon/firedragon_child_hurt_1"
+    ]
+  },
+  "firedragon_child_death": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:firedragon/firedragon_child_die_0"
+    ]
+  },
+  "firedragon_child_roar": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:firedragon/firedragon_child_die_0"
+    ]
+  },
+  "firedragon_teen_idle": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:firedragon/firedragon_teen_idle_0",
+      "examplemod:firedragon/firedragon_teen_idle_1",
+      "examplemod:firedragon/firedragon_teen_idle_2",
+      "examplemod:firedragon/firedragon_teen_idle_3",
+      "examplemod:firedragon/firedragon_teen_idle_4",
+      "examplemod:firedragon/firedragon_teen_idle_5"
+    ]
+  },
+  "firedragon_teen_hurt": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:firedragon/firedragon_teen_hurt_0",
+      "examplemod:firedragon/firedragon_teen_hurt_1"
+    ]
+  },
+  "firedragon_teen_death": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:firedragon/firedragon_teen_die_0"
+    ]
+  },
+  "firedragon_teen_roar": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:firedragon/firedragon_teen_roar_0",
+      "examplemod:firedragon/firedragon_teen_roar_1"
+    ]
+  },
+  "firedragon_adult_idle": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:firedragon/firedragon_adult_idle_0",
+      "examplemod:firedragon/firedragon_adult_idle_1",
+      "examplemod:firedragon/firedragon_adult_idle_2",
+      "examplemod:firedragon/firedragon_adult_idle_3"
+    ]
+  },
+  "firedragon_adult_hurt": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:firedragon/firedragon_adult_hurt_0",
+      "examplemod:firedragon/firedragon_adult_hurt_1",
+      "examplemod:firedragon/firedragon_adult_hurt_2"
+    ]
+  },
+  "firedragon_adult_death": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:firedragon/firedragon_adult_hurt_0",
+      "examplemod:firedragon/firedragon_adult_hurt_1",
+      "examplemod:firedragon/firedragon_adult_hurt_2"
+    ]
+  },
+  "firedragon_adult_roar": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:firedragon/firedragon_adult_roar_0",
+      "examplemod:firedragon/firedragon_adult_roar_1"
+    ]
+  },
+  "icedragon_breathe": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:icedragon/icedragon_breathe"
+    ]
+  },
+  "icedragon_child_idle": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:icedragon/icedragon_child_idle_0",
+      "examplemod:icedragon/icedragon_child_idle_1",
+      "examplemod:icedragon/icedragon_child_idle_2"
+    ]
+  },
+  "icedragon_child_hurt": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:icedragon/icedragon_child_hurt_0",
+      "examplemod:icedragon/icedragon_child_hurt_1",
+      "examplemod:icedragon/icedragon_child_hurt_2",
+      "examplemod:icedragon/icedragon_child_hurt_3"
+    ]
+  },
+  "icedragon_child_death": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:icedragon/icedragon_child_hurt_0",
+      "examplemod:icedragon/icedragon_child_hurt_1",
+      "examplemod:icedragon/icedragon_child_hurt_2",
+      "examplemod:icedragon/icedragon_child_hurt_3"
+    ]
+  },
+  "icedragon_child_roar": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:icedragon/icedragon_child_die_0"
+    ]
+  },
+  "icedragon_teen_idle": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:icedragon/icedragon_teen_idle_0",
+      "examplemod:icedragon/icedragon_teen_idle_1",
+      "examplemod:icedragon/icedragon_teen_idle_2",
+      "examplemod:icedragon/icedragon_teen_idle_3"
+    ]
+  },
+  "icedragon_teen_hurt": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:icedragon/icedragon_teen_hurt_0",
+      "examplemod:icedragon/icedragon_teen_hurt_1",
+      "examplemod:icedragon/icedragon_teen_hurt_2"
+    ]
+  },
+  "icedragon_teen_death": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:icedragon/icedragon_teen_die_0",
+      "examplemod:icedragon/icedragon_teen_die_1"
+    ]
+  },
+  "icedragon_teen_roar": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:icedragon/icedragon_teen_roar_0",
+      "examplemod:icedragon/icedragon_teen_roar_1"
+    ]
+  },
+  "icedragon_adult_idle": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:icedragon/icedragon_adult_idle_0",
+      "examplemod:icedragon/icedragon_adult_idle_1",
+      "examplemod:icedragon/icedragon_adult_idle_2"
+    ]
+  },
+  "icedragon_adult_hurt": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:icedragon/icedragon_adult_hurt_0",
+      "examplemod:icedragon/icedragon_adult_hurt_1",
+      "examplemod:icedragon/icedragon_adult_hurt_2"
+    ]
+  },
+  "icedragon_adult_death": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:icedragon/icedragon_adult_die_0",
+      "examplemod:icedragon/icedragon_adult_die_1"
+    ]
+  },
+  "icedragon_adult_roar": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:icedragon/icedragon_adult_roar_0",
+      "examplemod:icedragon/icedragon_adult_roar_1"
+    ]
+  },
+  "lightningdragon_breath": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:lightningdragon/lightningdragon_breath"
+    ]
+  },
+  "lightningdragon_breath_crackle": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:lightningdragon/lightningdragon_breath_crackle"
+    ]
+  },
+  "lightningdragon_child_idle": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:lightningdragon/lightningdragon_child_idle_0",
+      "examplemod:lightningdragon/lightningdragon_child_idle_1",
+      "examplemod:lightningdragon/lightningdragon_child_idle_2"
+    ]
+  },
+  "lightningdragon_child_hurt": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:lightningdragon/lightningdragon_child_hurt_0",
+      "examplemod:lightningdragon/lightningdragon_child_hurt_1",
+      "examplemod:lightningdragon/lightningdragon_child_hurt_2"
+    ]
+  },
+  "lightningdragon_child_death": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:lightningdragon/lightningdragon_child_die_0"
+    ]
+  },
+  "lightningdragon_child_roar": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:lightningdragon/lightningdragon_child_die_0"
+    ]
+  },
+  "lightningdragon_teen_idle": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:lightningdragon/lightningdragon_teen_idle_0",
+      "examplemod:lightningdragon/lightningdragon_teen_idle_1",
+      "examplemod:lightningdragon/lightningdragon_teen_idle_2"
+    ]
+  },
+  "lightningdragon_teen_hurt": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:lightningdragon/lightningdragon_teen_hurt_0",
+      "examplemod:lightningdragon/lightningdragon_teen_hurt_1",
+      "examplemod:lightningdragon/lightningdragon_teen_hurt_2"
+    ]
+  },
+  "lightningdragon_teen_death": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:lightningdragon/lightningdragon_teen_die_0"
+    ]
+  },
+  "lightningdragon_teen_roar": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:lightningdragon/lightningdragon_teen_roar_0",
+      "examplemod:lightningdragon/lightningdragon_teen_roar_1"
+    ]
+  },
+  "lightningdragon_adult_idle": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:lightningdragon/lightningdragon_adult_idle_0",
+      "examplemod:lightningdragon/lightningdragon_adult_idle_1",
+      "examplemod:lightningdragon/lightningdragon_adult_idle_2"
+    ]
+  },
+  "lightningdragon_adult_hurt": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:lightningdragon/lightningdragon_adult_hurt_0",
+      "examplemod:lightningdragon/lightningdragon_adult_hurt_1",
+      "examplemod:lightningdragon/lightningdragon_adult_hurt_2"
+    ]
+  },
+  "lightningdragon_adult_death": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:lightningdragon/lightningdragon_adult_hurt_0",
+      "examplemod:lightningdragon/lightningdragon_adult_hurt_1",
+      "examplemod:lightningdragon/lightningdragon_adult_hurt_2"
+    ]
+  },
+  "lightningdragon_adult_roar": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:lightningdragon/lightningdragon_adult_roar_0",
+      "examplemod:lightningdragon/lightningdragon_adult_roar_1",
+      "examplemod:lightningdragon/lightningdragon_adult_roar_2"
+    ]
+  },
+  "worm_ambient": {
+    "category": "hostile",
+    "sounds": [
+      "examplemod:worm/amb_1",
+      "examplemod:worm/amb_2",
+      "examplemod:worm/amb_3",
+      "examplemod:worm/amb_4",
+      "examplemod:worm/amb_5",
+      "examplemod:worm/amb_6"
+
+    ]
+  },  "worm_beam": {
+  "category": "hostile",
+  "sounds": [
+    "examplemod:worm/beam"
+
+  ]
+},"worm_hurt": {
+  "category": "hostile",
+  "sounds": [
+    "examplemod:worm/hurt_1",
+    "examplemod:worm/hurt_2",
+    "examplemod:worm/hurt_3"
+
+  ]
+},"worm_roar": {
+  "category": "hostile",
+  "sounds": [
+    "examplemod:worm/roar_1"
+
+  ]
+},"wyrm_boss_music": {
+  "category": "music",
+  "sounds": [
+    { "name": "examplemod:music/wyrm_fugue", "stream": true }
+  ]
+},"LENNY": {
+  "category": "music",
+  "sounds": [
+    { "name": "examplemod:music/AQuietTime", "stream": true }
+  ]
+}
+}

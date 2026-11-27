@@ -1,0 +1,1202 @@
+# Items
+
+item.ItemWyrmBlade.name=Wyrm Blade
+item.ItemDepthGem.name=Wyrm Gem
+item.ItemWormSummon.name=Wyrm Idol
+item.wyrm_mirror.name=Wyrm Mirror
+
+item.witherHeart.name=Withered Heart
+item.eternalFlame.name=Eternal Flame
+item.valkrieHalo.name=Valkyrie Halo
+item.twilightCrown.name=Twilight Crown
+item.dreadfulTongue.name=Dreadful Tongue
+item.primordial_eye.name=Primordial Eye
+item.slider_eye.name=Slider Eye
+item.iconOfSin.name=Ikon of Sin
+item.broodmother_silk.name=Broodmother Silk
+item.antlion_mandibles.name=Antlion Mandibles
+item.crushroom_spores.name=Crushroom Spores
+item.dimensional_skull.name=Dimensional Skull
+item.forboding_skull.name=Foreboding Skull
+
+
+item.twilight_star.name=Twilight Star
+item.swamp_effigy.name=Swamp Effigy
+item.demonic_offering.name=Demonic Offering
+
+item.battlegear2:shield.copper.name=Copper Shield
+item.battlegear2:shield.prometheum.name=Prometheum Shield
+item.battlegear2:shield.brass.name=Brass Shield
+item.battlegear2:shield.bronze.name=Bronze Shield
+item.battlegear2:shield.hepatizon.name=Hepatizon Shield
+item.battlegear2:shield.silver.name=Silver Shield
+item.battlegear2:shield.midasium.name=Midasium Shield
+item.battlegear2:shield.electrum.name=Electrum Shield
+item.battlegear2:shield.angmallen.name=Angmallen Shield
+item.battlegear2:shield.damascussteel.name=Damascus Steel Shield
+item.battlegear2:shield.steel.name=Steel Shield
+item.battlegear2:shield.ignatius.name=Ignatius Shield
+item.battlegear2:shield.deepiron.name=Deep Iron Shield
+item.battlegear2:shield.astralsilver.name=Astral Silver Shield
+item.battlegear2:shield.carmot.name=Carmot Shield
+item.battlegear2:shield.platinum.name=Platinum Shield
+item.battlegear2:shield.blacksteel.name=Black Steel Shield
+item.battlegear2:shield.shadowiron.name=Shadow Iron Shield
+item.battlegear2:shield.oureclase.name=Oureclase Shield
+item.battlegear2:shield.ceruclase.name=Ceruclase Shield
+item.battlegear2:shield.shadowsteel.name=Shadow Steel Shield
+item.battlegear2:shield.orichalcum.name=Orichalcum Shield
+item.battlegear2:shield.vyroxeres.name=Vyroxeres Shield
+item.battlegear2:shield.vulcanite.name=Vulcanite Shield
+item.battlegear2:shield.mithril.name=Mithril Shield
+item.battlegear2:shield.eximite.name=Eximite Shield
+item.battlegear2:shield.kalendrite.name=Kalendrite Shield
+item.battlegear2:shield.quicksilver.name=Quicksilver Shield
+item.battlegear2:shield.haderoth.name=Haderoth Shield
+item.battlegear2:shield.amordrine.name=Amordrine Shield
+item.battlegear2:shield.desichalkos.name=Desichalkos Shield
+item.battlegear2:shield.inolashite.name=Inolashite Shield
+item.battlegear2:shield.adamantine.name=Adamantine Shield
+item.battlegear2:shield.atlarus.name=Atlarus Shield
+item.battlegear2:shield.celenegil.name=Celenegil Shield
+item.battlegear2:shield.sanguinite.name=Sanguinite Shield
+item.battlegear2:shield.tartarite.name=Tartarite Shield
+item.battlegear2:shield.jade.name=Jade Shield
+item.battlegear2:shield.bone.name=Bone Shield
+item.battlegear2:shield.syrmorite.name=Syrmorite Shield
+item.battlegear2:shield.valonite.name=Valonite Shield
+item.battlegear2:shield.efrine.name=Efrine Shield
+item.battlegear2:shield.netherite.name=Netherite Shield
+item.battlegear2:shield.zanite.name=Zanite Shield
+item.battlegear2:shield.arkenium.name=Arkenium Shield
+item.battlegear2:shield.gravitite.name=Gravitite Shield
+item.battlegear2:shield.continuum.name=Continuum Shield
+item.battlegear2:shield.divineral.name=Divineral Shield
+item.battlegear2:shield.ironwood.name=Ironwood Shield
+item.battlegear2:shield.nagascale.name=Nagascale Shield
+item.battlegear2:shield.yeti.name=Yeti Shield
+item.battlegear2:shield.knightly.name=Knightly Shield
+item.battlegear2:shield.fiery.name=Fiery Shield
+
+item.bigSwordDeepIron.name=Deep Iron Greatsword
+item.bigSwordDesichalkos.name=Desichalkos Greatsword
+item.bigSwordBrass.name=Brass Greatsword
+item.bigSwordElectrum.name=Electrum Greatsword
+item.bigSwordPrometheum.name=Prometheum Greatsword
+item.bigSwordHaderoth.name=Haderoth Greatsword
+item.bigSwordQuicksilver.name=Quick Silver Greatsword
+item.bigSwordSilver.name=Silver Greatsword
+item.bigSwordSteel.name=Steel Greatsword
+item.bigSwordDamascusSteel.name=Damascus Steel Greatsword
+item.bigSwordAngmallen.name=Angmallen Greatsword
+item.bigSwordHepatizon.name=Hepatizon Greatsword
+item.bigSwordInolashite.name=Inolashite Greatsword
+item.bigSwordAmordrine.name=Amordrine Greatsword
+item.bigSwordMithril.name=Mithril Greatsword
+item.bigSwordAdamantine.name=Adamantine Greatsword
+item.bigSwordAtlarus.name=Atlarus Greatsword
+item.bigSwordShadowSteel.name=Shadow Steel Greatsword
+item.bigSwordBlacksteel.name=Black Steel Greatsword
+item.bigSwordTartarite.name=Tartarite Greatsword
+item.bigSwordVulcanite.name=Vulcanite Greatsword
+item.bigSwordCelenegil.name=Celenegil Greatsword
+item.bigSwordSanguinite.name=Sanguinite Greatsword
+item.bigSwordKalendrite.name=Kalendrite Greatsword
+item.bigSwordVyroxeres.name=Vyroxeres Greatsword
+item.bigSwordCeruclase.name=Ceruclase Greatsword
+item.bigSwordOureclase.name=Oureclase Greatsword
+item.bigSwordOrichalcum.name=Orichalcum Greatsword
+item.bigSwordIgnatius.name=Ignatius Greatsword
+item.bigSwordMidasium.name=Midasium Greatsword
+item.bigSwordCarmot.name=Carmot Greatsword
+item.bigSwordAstralSilver.name=Astral Silver Greatsword
+item.bigSwordPlatinum.name=Platinum Greatsword
+item.bigSwordShadowIron.name=Shadow Iron Greatsword
+item.bigSwordEximite.name=Eximite Greatsword
+item.bigSwordCopper.name=Copper Greatsword
+item.bigSwordBronze.name=Bronze Greatsword
+
+item.daggerDeepIron.name=Deep Iron Dagger
+item.daggerDesichalkos.name=Desichalkos Dagger
+item.daggerBrass.name=Brass Dagger
+item.daggerElectrum.name=Electrum Dagger
+item.daggerPrometheum.name=Prometheum Dagger
+item.daggerHaderoth.name=Haderoth Dagger
+item.daggerQuicksilver.name=Quick Silver Dagger
+item.daggerSilver.name=Silver Dagger
+item.daggerSteel.name=Steel Dagger
+item.daggerDamascusSteel.name=Damascus Steel Dagger
+item.daggerAngmallen.name=Angmallen Dagger
+item.daggerHepatizon.name=Hepatizon Dagger
+item.daggerInolashite.name=Inolashite Dagger
+item.daggerAmordrine.name=Amordrine Dagger
+item.daggerMithril.name=Mithril Dagger
+item.daggerAdamantine.name=Adamantine Dagger
+item.daggerAtlarus.name=Atlarus Dagger
+item.daggerShadowSteel.name=Shadow Steel Dagger
+item.daggerBlacksteel.name=Black Steel Dagger
+item.daggerTartarite.name=Tartarite Dagger
+item.daggerVulcanite.name=Vulcanite Dagger
+item.daggerCelenegil.name=Celenegil Dagger
+item.daggerSanguinite.name=Sanguinite Dagger
+item.daggerKalendrite.name=Kalendrite Dagger
+item.daggerVyroxeres.name=Vyroxeres Dagger
+item.daggerCeruclase.name=Ceruclase Dagger
+item.daggerOureclase.name=Oureclase Dagger
+item.daggerOrichalcum.name=Orichalcum Dagger
+item.daggerIgnatius.name=Ignatius Dagger
+item.daggerMidasium.name=Midasium Dagger
+item.daggerCarmot.name=Carmot Dagger
+item.daggerAstralSilver.name=Astral Silver Dagger
+item.daggerPlatinum.name=Platinum Dagger
+item.daggerShadowIron.name=Shadow Iron Dagger
+item.daggerEximite.name=Eximite Dagger
+item.daggerCopper.name=Copper Dagger
+item.daggerBronze.name=Bronze Dagger
+
+item.flamePendant.name=Flame Pendant
+item.thornPendant.name=Thorn Pendant
+item.voidCharm.name=Void Charm
+item.vitamins.name=Vitamins
+
+item.bedrockBreaker.name=The Bedrock Breaker
+item.ItemGoblinMace.name=Goblin Mace
+item.HotKnife.name=1,000 Degree Knife
+item.StopSign.name=Stop Sign
+item.mace.name=Mace
+item.Bannana.name=Banana
+item.GreasyCape.name=Greasy Cape
+item.RegalCape.name=Regal Cape
+item.CreeperCape.name=Creeper Cape
+item.1UpCape.name=1-Up Cape
+item.AbstractCape.name=Abstract Cape
+item.AlphaCape.name=Alpha Cape
+item.AmethystCape.name=Amethyst Cape
+item.BakedCape.name=Baked Cape
+item.BambooCape.name=Bamboo Cape
+item.BarrierCape.name=Barrier Cape
+item.BattleCape.name=Battle Cape
+item.BearCape.name=Bear Cape
+item.BeeCape.name=Bee Cape
+item.BlazeCape.name=Blaze Cape
+item.BlocksCape.name=Blocks Cape
+item.BloodMoonCape.name=Blood Moon Cape
+item.GildedBlueCape.name=Gilded Blue Cape
+item.BowCape.name=Bow Cape
+item.BurntCape.name=Burnt Cape
+item.BzombieCape.name=Bzombie Cape
+item.CakeCape.name=Cake Cape
+item.CandyCake.name=Candy Cape
+item.Cape!.name=Cape!
+item.CardCape.name=Card Cape
+item.CherryCape.name=Cherry Cape
+item.ChestCape.name=Chest Cape
+item.ChickenCape.name=Chicken Cape
+item.ChorusCape.name=Chorus Cape
+item.CobaltCape.name=Cobalt Cape
+item.CogCape.name=Cog Cape
+item.CommandCape.name=Command Cape
+item.CookieCape.name=Cookie Cape
+item.CoolCape.name=Cool Cape
+item.CowCape.name=Cow Cape
+item.CrossCape.name=Cross Cape
+item.CrownCape.name=Crown Cape
+item.DarkCape.name=Dark Cape
+item.DawnCape.name=Dawn Cape
+item.DiamondPickCape.name=Diamond Pick Cape
+item.DiamondSwordCape.name=Diamond Sword Cape
+item.DungeonsCape.name=Dungeons Cape
+item.EmeraldCape.name=Emerald Cape
+item.EndCape.name=End Cape
+item.EnderCape.name=Ender Cape
+item.EndermanCape.name=Enderman Cape
+item.FeatherCape.name=Feather Cape
+item.FireCape.name=Fire Cape
+item.FishCape.name=Fish Cape
+item.FishingCape.name=Fishing Cape
+item.FossilCape.name=Fossil Cape
+item.FoxCape.name=Fox Cape
+item.FreedomCape.name=Freedom Cape
+item.GappleCape.name=Golden Apple Cape
+item.GildedCape.name=Gilded Cape
+item.GlowsquidCape.name=Glowsquid Cape
+item.GoldPickCape.name=Gold Pick Cape
+item.GolemCape.name=Golem Cape
+item.GrassCape.name=Grass Cape
+item.Gildedblackcape.name=Gilded Black Cape
+item.GuardianCape.name=Guardian Cape
+item.HammerCape.name=Hammer Cape
+item.HardcoreCape.name=Hardcore Cape
+item.HollowCape.name=Hollow Cape
+item.HoneycomeCape.name=Honeycomb Cape
+item.HypixelCape.name=Hypixel Cape
+item.IceCape.name=Ice Cape
+item.JCape.name=J Cape
+item.JollyCape.name=Jolly Cape
+item.KermitCape.name=Kermit Cape
+item.KirbyCape.name=Kirby Cape
+item.BunnyCape.name=Bunny Cape
+item.MagmaCubeCape.name=Magma Cube Cape
+item.MinecoinCape.name=Minecoin Cape
+item.MoonCape.name=Moon Cape
+item.MountainCape.name=Mountain Cape
+item.NetherPortalCape.name=Nether Portal Cape
+item.NightCape.name=Night Cape
+item.OldOneCape.name=Old One Cape
+item.OmegaCape.name=Omega Cape
+item.OverworldCape.name=Overworld Cape
+item.PandaCape.name=Panda Cape
+item.ParrotCape.name=Parrot Cape
+item.PenguinCape.name=Penguin Cape
+item.PepeCape.name=Pepe Cape
+item.PigCape.name=Pig Cape
+item.PikaCape.name=Pika Cape
+item.PirateCape.name=Pirate Cape
+item.PotionCape.name=Potion Cape
+item.Pumpkape.name=Pumpkin Cape
+item.PurpleGuyCape.name=Purple Guy Cape
+item.Cape?.name=Cape?
+item.RacoonCape.name=Raccoon Cape
+item.RainCape.name=Rain Cape
+item.RedstoneCape.name=Redstone Cape
+item.RoseCape.name=Rose Cape
+item.ScarabCape.name=Scarab Cape
+item.SkulkCape.name=Skulk Cape
+item.SkullCape.name=Skull Cape
+item.SlimeCape.name=Slime Cape
+item.SlimeyCape.name=Slimey Cape
+item.SnowballCape.name=Snowball Cape
+item.SnowmanCape.name=Snowman Cape
+item.SpiderCape.name=Spider Cape
+item.StinkyCape.name=Stinky Cape
+item.StormCape.name=Storm Cape
+item.StrawberryCape.name=Strawberry Cape
+item.SunsetCape.name=Sunset Cape
+item.SusCape.name=Sus Cape
+item.TaoCape.name=Tao Cape
+item.TempleCape.name=Temple Cape
+item.TigerCape.name=Tiger Cape
+item.TNTCape.name=TNT Cape
+item.TransformationCape.name=Transformation Cape
+item.TrollCape.name=Troll Cape
+item.TwilightCape.name=Twilight Cape
+item.WardenCape.name=Warden Cape
+item.WatermelonCape.name=Watermelon Cape
+item.WitherCape.name=Wither Cape
+item.WitherskullCape.name=Wither Skull Cape
+item.XmasCape.name=Christmas Cape
+item.YourCape.name=Your Cape
+item.piston_cape.name=Piston Cape
+
+item.adamantine_bow.name=Adamantine Bow
+item.amordrine_bow.name=Amordrine Bow
+item.angmallen_bow.name=Angmallen Bow
+item.astralSilver_bow.name=Astral Silver Bow
+item.atlarus_bow.name=Atlarus Bow
+item.blackSteel_bow.name=Black Steel Bow
+item.brass_bow.name=Brass Bow
+item.bronze_bow.name=Bronze Bow
+item.carmot_bow.name=Carmot Bow
+item.celenegil_bow.name=Celenegil Bow
+item.ceruclase_bow.name=Ceruclase Bow
+item.copper_bow.name=Copper Bow
+item.damascusSteel_bow.name=Damascus Steel Bow
+item.deepIron_bow.name=Deep Iron Bow
+item.desichalkos_bow.name=Desichalkos Bow
+item.electrum_bow.name=Electrum Bow
+item.eximite_bow.name=Eximite Bow
+item.haderoth_bow.name=Haderoth Bow
+item.hepatizon_bow.name=Hepatizon Bow
+item.ignatius_bow.name=Ignatius Bow
+item.inolashite_bow.name=Inolashite Bow
+item.kalendrite_bow.name=Kalendrite Bow
+item.midasium_bow.name=Midasium Bow
+item.mithril_bow.name=Mithril Bow
+item.orichalcum_bow.name=Orichalcum Bow
+item.oureclase_bow.name=Oureclase Bow
+item.platinum_bow.name=Platinum Bow
+item.prometheum_bow.name=Prometheum Bow
+item.quicksilver_bow.name=Quicksilver Bow
+item.sanguinite_bow.name=Sanguinite Bow
+item.shadowIron_bow.name=Shadow Iron Bow
+item.shadowSteel_bow.name=Shadow Steel Bow
+item.silver_bow.name=Silver Bow
+item.steel_bow.name=Steel Bow
+item.tartarite_bow.name=Tartarite Bow
+item.vulcanite_bow.name=Vulcanite Bow
+item.vyroxeres_bow.name=Vyroxeres Bow
+
+item.luckyHorseshoe.name=Lucky Horseshoe
+item.ItemBezoar.name=Bezoar
+item.cloudInABottle.name=Cloud in a Bottle
+item.gravityBelt.name=Gravity Belt
+item.ringOverclocking.name=Ring of Overclocking
+item.ItemCyclopsEye.name=Eye of Cyclops
+item.cyclops_skull.name=Cyclops Skull
+item.troll_skull.name=Troll Skull
+item.shiny_scales.name=Shiny Scales
+item.siren_tear.name=Siren Tear
+item.hippocampus_slapper.name=Hippocampus Slapper
+item.hippocampus_fin.name=Hippocampus Fin
+
+item.balloon.name=Balloon
+item.forbiddenFruit.name=Forbidden Fruit
+item.forbiddenFruit.desc.0=§7Grants immunity to Hunger
+item.forbiddenFruit.desc.1=§7Grants immunity to Nausea
+item.obsidianSkull.name=Obsidian Skull
+item.obsidianSkull.desc.0=§7Grants Fire Resistance
+item.obsidianSkull.desc.1=§7Immunity to burning
+item.sunglasses.name=Sunglasses
+item.crossNecklace.name=Cross Necklace
+item.crossNecklace.desc.0=§7Grants extended invincibility after damage
+
+
+item.sheepDisguiseHelmet.name=Sheep Disguise Helmet
+item.sheepDisguiseChestplate.name=Sheep Disguise Chestplate
+item.sheepDisguiseLeggings.name=Sheep Disguise Leggings
+item.sheepDisguiseBoots.name=Sheep Disguise Boots
+item.itemChitenYellow.name=Yellow Deathworm Chitin
+item.itemChitenWhite.name=White Deathworm Chitin
+item.itemChitenRed.name=Red Deathworm Chitin
+item.deathworm_egg.name=Deathworm Egg
+item.iceandfire.deathworm_egg.name=Deathworm Egg
+item.deathworm_egg_giant.name=Giant Deathworm Egg
+item.iceandfire.deathworm_egg_giant.name=Giant Deathworm Egg
+item.deathworm_yellow_helmet.name=Yellow Deathworm Helmet
+item.deathworm_yellow_chestplate.name=Yellow Deathworm Chestplate
+item.deathworm_yellow_leggings.name=Yellow Deathworm Leggings
+item.deathworm_yellow_boots.name=Yellow Deathworm Boots
+
+item.deathworm_white_helmet.name=White Deathworm Helmet
+item.deathworm_white_chestplate.name=White Deathworm Chestplate
+item.deathworm_white_leggings.name=White Deathworm Leggings
+item.deathworm_white_boots.name=White Deathworm Boots
+
+item.deathworm_red_helmet.name=Red Deathworm Helmet
+item.deathworm_red_chestplate.name=Red Deathworm Chestplate
+item.deathworm_red_leggings.name=Red Deathworm Leggings
+item.deathworm_red_boots.name=Red Deathworm Boots
+
+
+
+item.iceandfire.troll_weapon.axe.name=Troll's Axe
+item.iceandfire.troll_weapon.column.name=Troll's Stone Column
+item.iceandfire.troll_weapon.column_forest.name=Troll's Mossy Column
+item.iceandfire.troll_weapon.column_frost.name=Troll's Frosted Col
+item.iceandfire.troll_weapon.hammer.name=Troll's Hammer
+item.iceandfire.troll_weapon.trunk.name=Troll's Tree Trunk
+item.iceandfire.troll_weapon.trunk_frost.name=Troll's Frosted Tree Trunk
+item.troll_tusk.name=Troll Tusk
+item.troll_leather_forest.name=Forest Troll Leather
+item.troll_leather_frost.name=Frost Troll Leather
+item.troll_leather_mountain.name=Mountain Troll Leather
+item.forest_troll_leather_helmet.name=Forest Troll Leather Helmet
+item.forest_troll_leather_chestplate.name=Forest Troll Leather Chestplate
+item.forest_troll_leather_leggings.name=Forest Troll Leather Leggings
+item.forest_troll_leather_boots.name=Forest Troll Leather Boots
+item.frost_troll_leather_helmet.name=Frost Troll Leather Helmet
+item.frost_troll_leather_chestplate.name=Frost Troll Leather Chestplate
+item.frost_troll_leather_leggings.name=Frost Troll Leather Leggings
+item.frost_troll_leather_boots.name=Frost Troll Leather Boots
+item.mountain_troll_leather_helmet.name=Mountain Troll Leather Helmet
+item.mountain_troll_leather_chestplate.name=Mountain Troll Leather Chestplate
+item.mountain_troll_leather_leggings.name=Mountain Troll Leather Leggings
+item.mountain_troll_leather_boots.name=Mountain Troll Leather Boots
+item.iceandfire.troll_leather_armor_helmet.desc=-10%% Projectile Damage
+item.iceandfire.troll_leather_armor_chestplate.desc=-30%% Projectile Damage
+item.iceandfire.troll_leather_armor_leggings.desc=-20%% Projectile Damage
+item.iceandfire.troll_leather_armor_boots.desc=-10%% Projectile Damage
+item.iceandfire.legendary_weapon.desc=§6Legendary Weapon
+
+item.bone_gloves.name=Bone Gloves
+item.bone_pendant.name=Bone Pendant
+item.bone_ring.name=Bone Ring
+
+item.lurker_gloves.name=Lurker Skin Gloves
+
+item.valonite_gloves.name=Valonite Gloves
+item.valonite_pendant.name=Valonite Pendant
+item.valonite_ring.name=Valonite Ring
+
+item.syrmorite_gloves.name=Syrmorite Gloves
+item.syrmorite_pendant.name=Syrmorite Pendant
+item.syrmorite_ring.name=Syrmorite Ring
+
+item.carmot_gloves.name=Carmot Gloves
+item.carmot_pendant.name=Carmot Pendant
+item.carmot_ring.name=Carmot Ring
+
+item.silver_gloves.name=Silver Gloves
+item.silver_pendant.name=Silver Pendant
+item.silver_ring.name=Silver Ring
+
+item.deepiron_gloves.name=Deep Iron Gloves
+item.deepiron_pendant.name=Deep Iron Pendant
+item.deepiron_ring.name=Deep Iron Ring
+
+item.astralsilver_gloves.name=Astral Silver Gloves
+item.astralsilver_pendant.name=Astral Silver Pendant
+item.astralsilver_ring.name=Astral Silver Ring
+
+item.platinum_gloves.name=Platinum Gloves
+item.platinum_pendant.name=Platinum Pendant
+item.platinum_ring.name=Platinum Ring
+
+item.oureclase_gloves.name=Oureclase Gloves
+item.oureclase_pendant.name=Oureclase Pendant
+item.oureclase_ring.name=Oureclase Ring
+
+item.shadowiron_gloves.name=Shadow Iron Gloves
+item.shadowiron_pendant.name=Shadow Iron Pendant
+item.shadowiron_ring.name=Shadow Iron Ring
+
+item.orichalcum_gloves.name=Orichalcum Gloves
+item.orichalcum_pendant.name=Orichalcum Pendant
+item.orichalcum_ring.name=Orichalcum Ring
+
+item.ignatius_gloves.name=Ignatius Gloves
+item.ignatius_pendant.name=Ignatius Pendant
+item.ignatius_ring.name=Ignatius Ring
+
+item.midasium_gloves.name=Midasium Gloves
+item.midasium_pendant.name=Midasium Pendant
+item.midasium_ring.name=Midasium Ring
+
+item.vyroxeres_gloves.name=Vyroxeres Gloves
+item.vyroxeres_pendant.name=Vyroxeres Pendant
+item.vyroxeres_ring.name=Vyroxeres Ring
+
+item.ceruclase_gloves.name=Ceruclase Gloves
+item.ceruclase_pendant.name=Ceruclase Pendant
+item.ceruclase_ring.name=Ceruclase Ring
+
+item.sanguinite_gloves.name=Sanguinite Gloves
+item.sanguinite_pendant.name=Sanguinite Pendant
+item.sanguinite_ring.name=Sanguinite Ring
+
+item.kalendrite_gloves.name=Kalendrite Gloves
+item.kalendrite_pendant.name=Kalendrite Pendant
+item.kalendrite_ring.name=Kalendrite Ring
+
+item.copper_gloves.name=Copper Gloves
+item.copper_pendant.name=Copper Pendant
+item.copper_ring.name=Copper Ring
+
+item.brass_gloves.name=Brass Gloves
+item.brass_pendant.name=Brass Pendant
+item.brass_ring.name=Brass Ring
+
+item.bronze_gloves.name=Bronze Gloves
+item.bronze_pendant.name=Bronze Pendant
+item.bronze_ring.name=Bronze Ring
+
+item.electrum_gloves.name=Electrum Gloves
+item.electrum_pendant.name=Electrum Pendant
+item.electrum_ring.name=Electrum Ring
+
+item.prometheum_gloves.name=Prometheum Gloves
+item.prometheum_pendant.name=Prometheum Pendant
+item.prometheum_ring.name=Prometheum Ring
+
+item.quicksilver_gloves.name=Quicksilver Gloves
+item.quicksilver_pendant.name=Quicksilver Pendant
+item.quicksilver_ring.name=Quicksilver Ring
+
+item.steel_gloves.name=Steel Gloves
+item.steel_pendant.name=Steel Pendant
+item.steel_ring.name=Steel Ring
+
+item.damascusSteel_gloves.name=Damascus Steel Gloves
+item.damascusSteel_pendant.name=Damascus Steel Pendant
+item.damascusSteel_ring.name=Damascus Steel Ring
+
+item.angmallen_gloves.name=Angmallen Gloves
+item.angmallen_pendant.name=Angmallen Pendant
+item.angmallen_ring.name=Angmallen Ring
+
+item.hepatizon_gloves.name=Hepatizon Gloves
+item.hepatizon_pendant.name=Hepatizon Pendant
+item.hepatizon_ring.name=Hepatizon Ring
+
+item.celenegil_gloves.name=Celenegil Gloves
+item.celenegil_pendant.name=Celenegil Pendant
+item.celenegil_ring.name=Celenegil Ring
+
+item.haderoth_gloves.name=Haderoth Gloves
+item.haderoth_pendant.name=Haderoth Pendant
+item.haderoth_ring.name=Haderoth Ring
+
+item.eximite_gloves.name=Eximite Gloves
+item.eximite_pendant.name=Eximite Pendant
+item.eximite_ring.name=Eximite Ring
+
+item.inolashite_gloves.name=Inolashite Gloves
+item.inolashite_pendant.name=Inolashite Pendant
+item.inolashite_ring.name=Inolashite Ring
+
+item.amordrine_gloves.name=Amordrine Gloves
+item.amordrine_pendant.name=Amordrine Pendant
+item.amordrine_ring.name=Amordrine Ring
+
+item.mithril_gloves.name=Mithril Gloves
+item.mithril_pendant.name=Mithril Pendant
+item.mithril_ring.name=Mithril Ring
+
+item.adamantine_gloves.name=Adamantine Gloves
+item.adamantine_pendant.name=Adamantine Pendant
+item.adamantine_ring.name=Adamantine Ring
+
+item.atlarus_gloves.name=Atlarus Gloves
+item.atlarus_pendant.name=Atlarus Pendant
+item.atlarus_ring.name=Atlarus Ring
+
+item.shadowSteel_gloves.name=Shadow Steel Gloves
+item.shadowSteel_pendant.name=Shadow Steel Pendant
+item.shadowSteel_ring.name=Shadow Steel Ring
+
+item.blacksteel_gloves.name=Blacksteel Gloves
+item.blacksteel_pendant.name=Blacksteel Pendant
+item.blacksteel_ring.name=Blacksteel Ring
+
+item.tartarite_gloves.name=Tartarite Gloves
+item.tartarite_pendant.name=Tartarite Pendant
+item.tartarite_ring.name=Tartarite Ring
+
+item.vulcanite_gloves.name=Vulcanite Gloves
+item.vulcanite_pendant.name=Vulcanite Pendant
+item.vulcanite_ring.name=Vulcanite Ring
+
+item.desichalkos_gloves.name=Desichalkos Gloves
+item.desichalkos_pendant.name=Desichalkos Pendant
+item.desichalkos_ring.name=Desichalkos Ring
+
+item.ironwood_gloves.name=Ironwood Gloves
+item.steeleaf_gloves.name=Steeleaf Gloves
+item.knightmetal_gloves.name=Knightmetal Gloves
+item.fiery_gloves.name=Fiery Gloves
+item.arctic_gloves.name=Arctic Gloves
+item.phantom_gloves.name=Phantom Gloves
+item.yeti_gloves.name=Yeti Gloves
+
+item.ironwood_ring.name=Ironwood Ring
+item.ironwood_pendant.name=Ironwood Pendant
+
+item.steeleaf_ring.name=Steeleaf Ring
+item.steeleaf_pendant.name=Steeleaf Pendant
+
+item.knightmetal_ring.name=Knightmetal Ring
+item.knightmetal_pendant.name=Knightmetal Pendant
+
+item.fiery_ring.name=Fiery Ring
+item.fiery_pendant.name=Fiery Pendant
+
+item.phantom_ring.name=Phantom Ring
+item.phantom_pendant.name=Phantom Pendant
+
+### --- Steeleaf ---
+item.battleaxe.steeleaf.name=Steeleaf Battleaxe
+item.boomerang.steeleaf.name=Steeleaf Boomerang
+item.flail.steeleaf.name=Steeleaf Flail
+item.halberd.steeleaf.name=Steeleaf Halberd
+item.katana.steeleaf.name=Steeleaf Katana
+item.knife.steeleaf.name=Steeleaf Knife
+item.musketbayonet.steeleaf.name=Musket with Steeleaf Bayonet
+item.spear.steeleaf.name=Steeleaf Spear
+item.warhammer.steeleaf.name=Steeleaf Warhammer
+
+### --- Ironwood ---
+item.battleaxe.ironwood.name=Ironwood Battleaxe
+item.boomerang.ironwood.name=Ironwood Boomerang
+item.flail.ironwood.name=Ironwood Flail
+item.halberd.ironwood.name=Ironwood Halberd
+item.katana.ironwood.name=Ironwood Katana
+item.knife.ironwood.name=Ironwood Knife
+item.musketbayonet.ironwood.name=Musket with Ironwood Bayonet
+item.spear.ironwood.name=Ironwood Spear
+item.warhammer.ironwood.name=Ironwood Warhammer
+
+### --- Fiery ---
+item.battleaxe.fiery.name=Fiery Battleaxe
+item.boomerang.fiery.name=Fiery Boomerang
+item.flail.fiery.name=Fiery Flail
+item.halberd.fiery.name=Fiery Halberd
+item.katana.fiery.name=Fiery Katana
+item.knife.fiery.name=Fiery Knife
+item.musketbayonet.fiery.name=Musket with Fiery Bayonet
+item.spear.fiery.name=Fiery Spear
+item.warhammer.fiery.name=Fiery Warhammer
+
+### --- Knightmetal ---
+item.battleaxe.knightmetal.name=Knightmetal Battleaxe
+item.boomerang.knightmetal.name=Knightmetal Boomerang
+item.flail.knightmetal.name=Knightmetal Flail
+item.halberd.knightmetal.name=Knightmetal Halberd
+item.katana.knightmetal.name=Knightmetal Katana
+item.knife.knightmetal.name=Knightmetal Knife
+item.musketbayonet.knightmetal.name=Musket with Knightmetal Bayonet
+item.spear.knightmetal.name=Knightmetal Spear
+item.warhammer.knightmetal.name=Knightmetal Warhammer
+
+### --- Weedwood ---
+item.battleaxe.weedwood.name=Weedwood Battleaxe
+item.boomerang.weedwood.name=Weedwood Boomerang
+item.flail.weedwood.name=Weedwood Flail
+item.halberd.weedwood.name=Weedwood Halberd
+item.katana.weedwood.name=Weedwood Katana
+item.knife.weedwood.name=Weedwood Knife
+item.musketbayonet.weedwood.name=Musket with Weedwood Bayonet
+item.spear.weedwood.name=Weedwood Spear
+item.warhammer.weedwood.name=Weedwood Warhammer
+
+### --- Octine ---
+item.battleaxe.octine.name=Octine Battleaxe
+item.boomerang.octine.name=Octine Boomerang
+item.flail.octine.name=Octine Flail
+item.halberd.octine.name=Octine Halberd
+item.katana.octine.name=Octine Katana
+item.knife.octine.name=Octine Knife
+item.musketbayonet.octine.name=Musket with Octine Bayonet
+item.spear.octine.name=Octine Spear
+item.warhammer.octine.name=Octine Warhammer
+
+### --- Slimy Bone ---
+item.battleaxe.slimybone.name=Bone Battleaxe
+item.boomerang.slimybone.name=Bone Boomerang
+item.flail.slimybone.name=Bone Flail
+item.halberd.slimybone.name=Bone Halberd
+item.katana.slimybone.name=Bone Katana
+item.knife.slimybone.name=Bone Knife
+item.musketbayonet.slimybone.name=Musket with Bone Bayonet
+item.spear.slimybone.name=Bone Spear
+item.warhammer.slimybone.name=Bone Warhammer
+
+### --- Valonite ---
+item.battleaxe.valonite.name=Valonite Battleaxe
+item.boomerang.valonite.name=Valonite Boomerang
+item.flail.valonite.name=Valonite Flail
+item.halberd.valonite.name=Valonite Halberd
+item.katana.valonite.name=Valonite Katana
+item.knife.valonite.name=Valonite Knife
+item.musketbayonet.valonite.name=Musket with Valonite Bayonet
+item.spear.valonite.name=Valonite Spear
+item.warhammer.valonite.name=Valonite Warhammer
+
+
+### --- Copper ---
+item.battleaxe.copper.name=Copper Battleaxe
+item.boomerang.copper.name=Copper Boomerang
+item.flail.copper.name=Copper Flail
+item.halberd.copper.name=Copper Halberd
+item.katana.copper.name=Copper Katana
+item.knife.copper.name=Copper Knife
+item.musketbayonet.copper.name=Musket with Copper Bayonet
+item.spear.copper.name=Copper Spear
+item.warhammer.copper.name=Copper Warhammer
+
+### --- DeepIron ---
+item.battleaxe.deepiron.name=DeepIron Battleaxe
+item.boomerang.deepiron.name=DeepIron Boomerang
+item.flail.deepiron.name=DeepIron Flail
+item.halberd.deepiron.name=DeepIron Halberd
+item.katana.deepiron.name=DeepIron Katana
+item.knife.deepiron.name=DeepIron Knife
+item.musketbayonet.deepiron.name=Musket with DeepIron Bayonet
+item.spear.deepiron.name=DeepIron Spear
+item.warhammer.deepiron.name=DeepIron Warhammer
+
+### --- desichalkos ---
+item.battleaxe.desichalkos.name=desichalkos Battleaxe
+item.boomerang.desichalkos.name=desichalkos Boomerang
+item.flail.desichalkos.name=desichalkos Flail
+item.halberd.desichalkos.name=desichalkos Halberd
+item.katana.desichalkos.name=desichalkos Katana
+item.knife.desichalkos.name=desichalkos Knife
+item.musketbayonet.desichalkos.name=Musket with desichalkos Bayonet
+item.spear.desichalkos.name=desichalkos Spear
+item.warhammer.desichalkos.name=desichalkos Warhammer
+
+### --- Brass ---
+item.battleaxe.brass.name=Brass Battleaxe
+item.boomerang.brass.name=Brass Boomerang
+item.flail.brass.name=Brass Flail
+item.halberd.brass.name=Brass Halberd
+item.katana.brass.name=Brass Katana
+item.knife.brass.name=Brass Knife
+item.musketbayonet.brass.name=Musket with Brass Bayonet
+item.spear.brass.name=Brass Spear
+item.warhammer.brass.name=Brass Warhammer
+
+### --- Bronze ---
+item.battleaxe.bronze.name=Bronze Battleaxe
+item.boomerang.bronze.name=Bronze Boomerang
+item.flail.bronze.name=Bronze Flail
+item.halberd.bronze.name=Bronze Halberd
+item.katana.bronze.name=Bronze Katana
+item.knife.bronze.name=Bronze Knife
+item.musketbayonet.bronze.name=Musket with Bronze Bayonet
+item.spear.bronze.name=Bronze Spear
+item.warhammer.bronze.name=Bronze Warhammer
+
+### --- Electrum ---
+item.battleaxe.electrum.name=Electrum Battleaxe
+item.boomerang.electrum.name=Electrum Boomerang
+item.flail.electrum.name=Electrum Flail
+item.halberd.electrum.name=Electrum Halberd
+item.katana.electrum.name=Electrum Katana
+item.knife.electrum.name=Electrum Knife
+item.musketbayonet.electrum.name=Musket with Electrum Bayonet
+item.spear.electrum.name=Electrum Spear
+item.warhammer.electrum.name=Electrum Warhammer
+
+### --- Prometheum ---
+item.battleaxe.prometheum.name=Prometheum Battleaxe
+item.boomerang.prometheum.name=Prometheum Boomerang
+item.flail.prometheum.name=Prometheum Flail
+item.halberd.prometheum.name=Prometheum Halberd
+item.katana.prometheum.name=Prometheum Katana
+item.knife.prometheum.name=Prometheum Knife
+item.musketbayonet.prometheum.name=Musket with Prometheum Bayonet
+item.spear.prometheum.name=Prometheum Spear
+item.warhammer.prometheum.name=Prometheum Warhammer
+
+### --- Haderoth ---
+item.battleaxe.haderoth.name=Haderoth Battleaxe
+item.boomerang.haderoth.name=Haderoth Boomerang
+item.flail.haderoth.name=Haderoth Flail
+item.halberd.haderoth.name=Haderoth Halberd
+item.katana.haderoth.name=Haderoth Katana
+item.knife.haderoth.name=Haderoth Knife
+item.musketbayonet.haderoth.name=Musket with Haderoth Bayonet
+item.spear.haderoth.name=Haderoth Spear
+item.warhammer.haderoth.name=Haderoth Warhammer
+
+### --- Quicksilver ---
+item.battleaxe.quicksilver.name=Quicksilver Battleaxe
+item.boomerang.quicksilver.name=Quicksilver Boomerang
+item.flail.quicksilver.name=Quicksilver Flail
+item.halberd.quicksilver.name=Quicksilver Halberd
+item.katana.quicksilver.name=Quicksilver Katana
+item.knife.quicksilver.name=Quicksilver Knife
+item.musketbayonet.quicksilver.name=Musket with Quicksilver Bayonet
+item.spear.quicksilver.name=Quicksilver Spear
+item.warhammer.quicksilver.name=Quicksilver Warhammer
+
+### --- Silver ---
+item.battleaxe.silver.name=Silver Battleaxe
+item.boomerang.silver.name=Silver Boomerang
+item.flail.silver.name=Silver Flail
+item.halberd.silver.name=Silver Halberd
+item.katana.silver.name=Silver Katana
+item.knife.silver.name=Silver Knife
+item.musketbayonet.silver.name=Musket with Silver Bayonet
+item.spear.silver.name=Silver Spear
+item.warhammer.silver.name=Silver Warhammer
+
+### --- Steel ---
+item.battleaxe.steel.name=Steel Battleaxe
+item.boomerang.steel.name=Steel Boomerang
+item.flail.steel.name=Steel Flail
+item.halberd.steel.name=Steel Halberd
+item.katana.steel.name=Steel Katana
+item.knife.steel.name=Steel Knife
+item.musketbayonet.steel.name=Musket with Steel Bayonet
+item.spear.steel.name=Steel Spear
+item.warhammer.steel.name=Steel Warhammer
+
+### --- DamascusSteel ---
+item.battleaxe.damascussteel.name=DamascusSteel Battleaxe
+item.boomerang.damascussteel.name=DamascusSteel Boomerang
+item.flail.damascussteel.name=DamascusSteel Flail
+item.halberd.damascussteel.name=DamascusSteel Halberd
+item.katana.damascussteel.name=DamascusSteel Katana
+item.knife.damascussteel.name=DamascusSteel Knife
+item.musketbayonet.damascussteel.name=Musket with DamascusSteel Bayonet
+item.spear.damascussteel.name=DamascusSteel Spear
+item.warhammer.damascussteel.name=DamascusSteel Warhammer
+
+### --- Angmallen ---
+item.battleaxe.angmallen.name=Angmallen Battleaxe
+item.boomerang.angmallen.name=Angmallen Boomerang
+item.flail.angmallen.name=Angmallen Flail
+item.halberd.angmallen.name=Angmallen Halberd
+item.katana.angmallen.name=Angmallen Katana
+item.knife.angmallen.name=Angmallen Knife
+item.musketbayonet.angmallen.name=Musket with Angmallen Bayonet
+item.spear.angmallen.name=Angmallen Spear
+item.warhammer.angmallen.name=Angmallen Warhammer
+
+### --- Hepatizon ---
+item.battleaxe.hepatizon.name=Hepatizon Battleaxe
+item.boomerang.hepatizon.name=Hepatizon Boomerang
+item.flail.hepatizon.name=Hepatizon Flail
+item.halberd.hepatizon.name=Hepatizon Halberd
+item.katana.hepatizon.name=Hepatizon Katana
+item.knife.hepatizon.name=Hepatizon Knife
+item.musketbayonet.hepatizon.name=Musket with Hepatizon Bayonet
+item.spear.hepatizon.name=Hepatizon Spear
+item.warhammer.hepatizon.name=Hepatizon Warhammer
+
+### --- Inolashite ---
+item.battleaxe.inolashite.name=Inolashite Battleaxe
+item.boomerang.inolashite.name=Inolashite Boomerang
+item.flail.inolashite.name=Inolashite Flail
+item.halberd.inolashite.name=Inolashite Halberd
+item.katana.inolashite.name=Inolashite Katana
+item.knife.inolashite.name=Inolashite Knife
+item.musketbayonet.inolashite.name=Musket with Inolashite Bayonet
+item.spear.inolashite.name=Inolashite Spear
+item.warhammer.inolashite.name=Inolashite Warhammer
+
+### --- Amordrine ---
+item.battleaxe.amordrine.name=Amordrine Battleaxe
+item.boomerang.amordrine.name=Amordrine Boomerang
+item.flail.amordrine.name=Amordrine Flail
+item.halberd.amordrine.name=Amordrine Halberd
+item.katana.amordrine.name=Amordrine Katana
+item.knife.amordrine.name=Amordrine Knife
+item.musketbayonet.amordrine.name=Musket with Amordrine Bayonet
+item.spear.amordrine.name=Amordrine Spear
+item.warhammer.amordrine.name=Amordrine Warhammer
+
+### --- Mithril ---
+item.battleaxe.mithril.name=Mithril Battleaxe
+item.boomerang.mithril.name=Mithril Boomerang
+item.flail.mithril.name=Mithril Flail
+item.halberd.mithril.name=Mithril Halberd
+item.katana.mithril.name=Mithril Katana
+item.knife.mithril.name=Mithril Knife
+item.musketbayonet.mithril.name=Musket with Mithril Bayonet
+item.spear.mithril.name=Mithril Spear
+item.warhammer.mithril.name=Mithril Warhammer
+
+### --- Adamantine ---
+item.battleaxe.adamantine.name=Adamantine Battleaxe
+item.boomerang.adamantine.name=Adamantine Boomerang
+item.flail.adamantine.name=Adamantine Flail
+item.halberd.adamantine.name=Adamantine Halberd
+item.katana.adamantine.name=Adamantine Katana
+item.knife.adamantine.name=Adamantine Knife
+item.musketbayonet.adamantine.name=Musket with Adamantine Bayonet
+item.spear.adamantine.name=Adamantine Spear
+item.warhammer.adamantine.name=Adamantine Warhammer
+
+### --- Atlarus ---
+item.battleaxe.atlarus.name=Atlarus Battleaxe
+item.boomerang.atlarus.name=Atlarus Boomerang
+item.flail.atlarus.name=Atlarus Flail
+item.halberd.atlarus.name=Atlarus Halberd
+item.katana.atlarus.name=Atlarus Katana
+item.knife.atlarus.name=Atlarus Knife
+item.musketbayonet.atlarus.name=Musket with Atlarus Bayonet
+item.spear.atlarus.name=Atlarus Spear
+item.warhammer.atlarus.name=Atlarus Warhammer
+
+### --- ShadowSteel ---
+item.battleaxe.shadowsteel.name=ShadowSteel Battleaxe
+item.boomerang.shadowsteel.name=ShadowSteel Boomerang
+item.flail.shadowsteel.name=ShadowSteel Flail
+item.halberd.shadowsteel.name=ShadowSteel Halberd
+item.katana.shadowsteel.name=ShadowSteel Katana
+item.knife.shadowsteel.name=ShadowSteel Knife
+item.musketbayonet.shadowsteel.name=Musket with ShadowSteel Bayonet
+item.spear.shadowsteel.name=ShadowSteel Spear
+item.warhammer.shadowsteel.name=ShadowSteel Warhammer
+
+### --- Blacksteel ---
+item.battleaxe.blacksteel.name=Blacksteel Battleaxe
+item.boomerang.blacksteel.name=Blacksteel Boomerang
+item.flail.blacksteel.name=Blacksteel Flail
+item.halberd.blacksteel.name=Blacksteel Halberd
+item.katana.blacksteel.name=Blacksteel Katana
+item.knife.blacksteel.name=Blacksteel Knife
+item.musketbayonet.blacksteel.name=Musket with Blacksteel Bayonet
+item.spear.blacksteel.name=Blacksteel Spear
+item.warhammer.blacksteel.name=Blacksteel Warhammer
+
+### --- Tartarite ---
+item.battleaxe.tartarite.name=Tartarite Battleaxe
+item.boomerang.tartarite.name=Tartarite Boomerang
+item.flail.tartarite.name=Tartarite Flail
+item.halberd.tartarite.name=Tartarite Halberd
+item.katana.tartarite.name=Tartarite Katana
+item.knife.tartarite.name=Tartarite Knife
+item.musketbayonet.tartarite.name=Musket with Tartarite Bayonet
+item.spear.tartarite.name=Tartarite Spear
+item.warhammer.tartarite.name=Tartarite Warhammer
+
+### --- Vulcanite ---
+item.battleaxe.vulcanite.name=Vulcanite Battleaxe
+item.boomerang.vulcanite.name=Vulcanite Boomerang
+item.flail.vulcanite.name=Vulcanite Flail
+item.halberd.vulcanite.name=Vulcanite Halberd
+item.katana.vulcanite.name=Vulcanite Katana
+item.knife.vulcanite.name=Vulcanite Knife
+item.musketbayonet.vulcanite.name=Musket with Vulcanite Bayonet
+item.spear.vulcanite.name=Vulcanite Spear
+item.warhammer.vulcanite.name=Vulcanite Warhammer
+
+### --- Celenegil ---
+item.battleaxe.celenegil.name=Celenegil Battleaxe
+item.boomerang.celenegil.name=Celenegil Boomerang
+item.flail.celenegil.name=Celenegil Flail
+item.halberd.celenegil.name=Celenegil Halberd
+item.katana.celenegil.name=Celenegil Katana
+item.knife.celenegil.name=Celenegil Knife
+item.musketbayonet.celenegil.name=Musket with Celenegil Bayonet
+item.spear.celenegil.name=Celenegil Spear
+item.warhammer.celenegil.name=Celenegil Warhammer
+
+### --- Sanguinite ---
+item.battleaxe.sanguinite.name=Sanguinite Battleaxe
+item.boomerang.sanguinite.name=Sanguinite Boomerang
+item.flail.sanguinite.name=Sanguinite Flail
+item.halberd.sanguinite.name=Sanguinite Halberd
+item.katana.sanguinite.name=Sanguinite Katana
+item.knife.sanguinite.name=Sanguinite Knife
+item.musketbayonet.sanguinite.name=Musket with Sanguinite Bayonet
+item.spear.sanguinite.name=Sanguinite Spear
+item.warhammer.sanguinite.name=Sanguinite Warhammer
+
+### --- Kalendrite ---
+item.battleaxe.kalendrite.name=Kalendrite Battleaxe
+item.boomerang.kalendrite.name=Kalendrite Boomerang
+item.flail.kalendrite.name=Kalendrite Flail
+item.halberd.kalendrite.name=Kalendrite Halberd
+item.katana.kalendrite.name=Kalendrite Katana
+item.knife.kalendrite.name=Kalendrite Knife
+item.musketbayonet.kalendrite.name=Musket with Kalendrite Bayonet
+item.spear.kalendrite.name=Kalendrite Spear
+item.warhammer.kalendrite.name=Kalendrite Warhammer
+
+### --- Vyroxeres ---
+item.battleaxe.vyroxeres.name=Vyroxeres Battleaxe
+item.boomerang.vyroxeres.name=Vyroxeres Boomerang
+item.flail.vyroxeres.name=Vyroxeres Flail
+item.halberd.vyroxeres.name=Vyroxeres Halberd
+item.katana.vyroxeres.name=Vyroxeres Katana
+item.knife.vyroxeres.name=Vyroxeres Knife
+item.musketbayonet.vyroxeres.name=Musket with Vyroxeres Bayonet
+item.spear.vyroxeres.name=Vyroxeres Spear
+item.warhammer.vyroxeres.name=Vyroxeres Warhammer
+
+### --- Ceruclase ---
+item.battleaxe.ceruclase.name=Ceruclase Battleaxe
+item.boomerang.ceruclase.name=Ceruclase Boomerang
+item.flail.ceruclase.name=Ceruclase Flail
+item.halberd.ceruclase.name=Ceruclase Halberd
+item.katana.ceruclase.name=Ceruclase Katana
+item.knife.ceruclase.name=Ceruclase Knife
+item.musketbayonet.ceruclase.name=Musket with Ceruclase Bayonet
+item.spear.ceruclase.name=Ceruclase Spear
+item.warhammer.ceruclase.name=Ceruclase Warhammer
+
+### --- Oureclase ---
+item.battleaxe.oureclase.name=Oureclase Battleaxe
+item.boomerang.oureclase.name=Oureclase Boomerang
+item.flail.oureclase.name=Oureclase Flail
+item.halberd.oureclase.name=Oureclase Halberd
+item.katana.oureclase.name=Oureclase Katana
+item.knife.oureclase.name=Oureclase Knife
+item.musketbayonet.oureclase.name=Musket with Oureclase Bayonet
+item.spear.oureclase.name=Oureclase Spear
+item.warhammer.oureclase.name=Oureclase Warhammer
+
+### --- Orichalcum ---
+item.battleaxe.orichalcum.name=Orichalcum Battleaxe
+item.boomerang.orichalcum.name=Orichalcum Boomerang
+item.flail.orichalcum.name=Orichalcum Flail
+item.halberd.orichalcum.name=Orichalcum Halberd
+item.katana.orichalcum.name=Orichalcum Katana
+item.knife.orichalcum.name=Orichalcum Knife
+item.musketbayonet.orichalcum.name=Musket with Orichalcum Bayonet
+item.spear.orichalcum.name=Orichalcum Spear
+item.warhammer.orichalcum.name=Orichalcum Warhammer
+
+### --- Ignatius ---
+item.battleaxe.ignatius.name=Ignatius Battleaxe
+item.boomerang.ignatius.name=Ignatius Boomerang
+item.flail.ignatius.name=Ignatius Flail
+item.halberd.ignatius.name=Ignatius Halberd
+item.katana.ignatius.name=Ignatius Katana
+item.knife.ignatius.name=Ignatius Knife
+item.musketbayonet.ignatius.name=Musket with Ignatius Bayonet
+item.spear.ignatius.name=Ignatius Spear
+item.warhammer.ignatius.name=Ignatius Warhammer
+
+### --- Midasium ---
+item.battleaxe.midasium.name=Midasium Battleaxe
+item.boomerang.midasium.name=Midasium Boomerang
+item.flail.midasium.name=Midasium Flail
+item.halberd.midasium.name=Midasium Halberd
+item.katana.midasium.name=Midasium Katana
+item.knife.midasium.name=Midasium Knife
+item.musketbayonet.midasium.name=Musket with Midasium Bayonet
+item.spear.midasium.name=Midasium Spear
+item.warhammer.midasium.name=Midasium Warhammer
+
+### --- Carmot ---
+item.battleaxe.carmot.name=Carmot Battleaxe
+item.boomerang.carmot.name=Carmot Boomerang
+item.flail.carmot.name=Carmot Flail
+item.halberd.carmot.name=Carmot Halberd
+item.katana.carmot.name=Carmot Katana
+item.knife.carmot.name=Carmot Knife
+item.musketbayonet.carmot.name=Musket with Carmot Bayonet
+item.spear.carmot.name=Carmot Spear
+item.warhammer.carmot.name=Carmot Warhammer
+
+### --- AstralSilver ---
+item.battleaxe.astralsilver.name=AstralSilver Battleaxe
+item.boomerang.astralsilver.name=AstralSilver Boomerang
+item.flail.astralsilver.name=AstralSilver Flail
+item.halberd.astralsilver.name=AstralSilver Halberd
+item.katana.astralsilver.name=AstralSilver Katana
+item.knife.astralsilver.name=AstralSilver Knife
+item.musketbayonet.astralsilver.name=Musket with AstralSilver Bayonet
+item.spear.astralsilver.name=AstralSilver Spear
+item.warhammer.astralsilver.name=AstralSilver Warhammer
+
+### --- Platinum ---
+item.battleaxe.platinum.name=Platinum Battleaxe
+item.boomerang.platinum.name=Platinum Boomerang
+item.flail.platinum.name=Platinum Flail
+item.halberd.platinum.name=Platinum Halberd
+item.katana.platinum.name=Platinum Katana
+item.knife.platinum.name=Platinum Knife
+item.musketbayonet.platinum.name=Musket with Platinum Bayonet
+item.spear.platinum.name=Platinum Spear
+item.warhammer.platinum.name=Platinum Warhammer
+
+### --- ShadowIron ---
+item.battleaxe.shadowiron.name=ShadowIron Battleaxe
+item.boomerang.shadowiron.name=ShadowIron Boomerang
+item.flail.shadowiron.name=ShadowIron Flail
+item.halberd.shadowiron.name=ShadowIron Halberd
+item.katana.shadowiron.name=ShadowIron Katana
+item.knife.shadowiron.name=ShadowIron Knife
+item.musketbayonet.shadowiron.name=Musket with ShadowIron Bayonet
+item.spear.shadowiron.name=ShadowIron Spear
+item.warhammer.shadowiron.name=ShadowIron Warhammer
+
+### --- Eximite ---
+item.battleaxe.eximite.name=Eximite Battleaxe
+item.boomerang.eximite.name=Eximite Boomerang
+item.flail.eximite.name=Eximite Flail
+item.halberd.eximite.name=Eximite Halberd
+item.katana.eximite.name=Eximite Katana
+item.knife.eximite.name=Eximite Knife
+item.musketbayonet.eximite.name=Musket with Eximite Bayonet
+item.spear.eximite.name=Eximite Spear
+item.warhammer.eximite.name=Eximite Warhammer
+
+### --- Jade ---
+item.battleaxe.jade.name=Jade Battleaxe
+item.boomerang.jade.name=Jade Boomerang
+item.flail.jade.name=Jade Flail
+item.halberd.jade.name=Jade Halberd
+item.katana.jade.name=Jade Katana
+item.knife.jade.name=Jade Knife
+item.musketbayonet.jade.name=Musket with Jade Bayonet
+item.spear.jade.name=Jade Spear
+item.warhammer.jade.name=Jade Warhammer
+
+item.ItemCyclopsEye.name=Cyclops Eye
+item.gorgon_head.name=Gorgon Head
+item.deathworm_egg.name=Deathworm Egg
+
+item.fire_scale_helmet_red.name=Red Fire Dragon Scale Helmet
+item.fire_scale_chest_red.name=Red Fire Dragon Scale Chestplate
+item.fire_scale_legs_red.name=Red Fire Dragon Scale Leggings
+item.fire_scale_boots_red.name=Red Fire Dragon Scale Boots
+item.fire_scale_helmet_green.name=Green Fire Dragon Scale Helmet
+item.fire_scale_chest_green.name=Green Fire Dragon Scale Chestplate
+item.fire_scale_legs_green.name=Green Fire Dragon Scale Leggings
+item.fire_scale_boots_green.name=Green Fire Dragon Scale Boots
+item.fire_scale_helmet_bronze.name=Bronze Fire Dragon Scale Helmet
+item.fire_scale_chest_bronze.name=Bronze Fire Dragon Scale Chestplate
+item.fire_scale_legs_bronze.name=Bronze Fire Dragon Scale Leggings
+item.fire_scale_boots_bronze.name=Bronze Fire Dragon Scale Boots
+item.fire_scale_helmet_gray.name=Gray Fire Dragon Scale Helmet
+item.fire_scale_chest_gray.name=Gray Fire Dragon Scale Chestplate
+item.fire_scale_legs_gray.name=Gray Fire Dragon Scale Leggings
+item.fire_scale_boots_gray.name=Gray Fire Dragon Scale Boots
+
+item.dragonscales_red.name=Red Fire Dragon Scales
+item.dragonscales_green.name=Green Fire Dragon Scales
+item.dragonscales_bronze.name=Bronze Fire Dragon Scales
+item.dragonscales_gray.name=Gray Fire Dragon Scales
+
+item.dragon_bone.name=Dragon Bone
+item.dragonbone_sword.name=Dragonbone Sword
+item.dragonbone_sword_fire.name=Fire Dragonbone Sword
+item.dragonbone_pickaxe.name=Dragonbone Pickaxe
+item.dragonbone_axe.name=Dragonbone Axe
+item.dragonbone_shovel.name=Dragonbone Shovel
+item.dragonbone_hoe.name=Dragonbone Hoe
+item.dragonbone_arrow.name=Dragonbone Arrow
+item.dragonbone_bow.name=Dragonbone Bow
+
+item.fire_dragon_blood.name=Fire Dragon Blood
+item.fire_dragon_heart.name=Fire Dragon Heart
+item.fire_dragon_flesh.name=Fire Dragon Flesh
+
+item.spawn_egg.name=Spawn Egg
+item.dragon_skull_fire.name=Fire Dragon Skull
+item.dragon_skull_ice.name=Ice Dragon Skull
+
+tile.dragon_bone_block.name=Dragon Bone Block
+
+
+#Tiles
+tile.blockGoldPile.name=Gold Pile
+tile.crackled_grass.name=Crackled Grass
+tile.crackled_dirt.name=Crackled Dirt
+tile.crackled_stone.name=Crackled Stone
+tile.crackled_cobblestone.name=Crackled Cobblestone
+tile.crackled_gravel.name=Crackled Gravel
+tile.ash.name=Ash
+
+tile.frozen_grass.name=Frozen Grass
+tile.frozen_dirt.name=Frozen Dirt
+tile.frozen_stone.name=Frozen Stone
+tile.frozen_cobblestone.name=Frozen Cobblestone
+tile.frozen_gravel.name=Frozen Gravel
+tile.frozen_splinters.name=Frozen Splinters
+tile.dragon_ice.name=Dragon Ice
+tile.silverpile.name=Silver Pile
+tile.dragon_ice_spikes.name=Ice Spikes
+
+tile.chared_grass.name=Charred Grass
+tile.chared_dirt.name=Charred Dirt
+tile.chared_stone.name=Charred Stone
+tile.chared_cobblestone.name=Charred Cobblestone
+tile.chared_gravel.name=Charred Gravel
+tile.ectoplasm.name=Ectoplasm
+
+tile.crumbling_bedrock.name=Crumbling Bedrock
+tile.fractured_bedrock.name=Fractured Bedrock
+tile.cracked_bedrock.name=Cracked Bedrock
+tile.dinted_bedrock.name=Dinted Bedrock
+
+tile.growth_crystal.name=Growth Crystal
+tile.glowing_fungus.name=Glowing Fungus
+tile.blue_light.name=Blue Light Crystal
+tile.yellow_light.name=Yellow Light Crystal
+tile.red_light.name=Red Light Crystal
+tile.purple_light.name=Purple Light Crystal
+tile.green_light.name=Green Light Crystal
+tile.unstablePortal.name=Unstable Portal
+tile.timedPortal.name=Unstable Portal
+
+# Entities
+entity.junction.EntityGoblin.name=Goblin
+entity.junction.EntityLilSludge.name=Sludgeling
+entity.junction.EntityUnburied.name=Unburied
+entity.junction.EntityPingu.name=Penghoul
+entity.junction.EntityBanshee.name=Banshee
+entity.junction.EntityCyclops.name=Cyclops
+entity.junction.EntitySiren.name=Siren
+entity.junction.EntityHippocampus.name=Hippocampus
+entity.junction.EntityTroll.name=Troll
+entity.junction.EntityDeathWorm.name=Death Worm
+entity.junction.EntityWyrm.name=The Great Devourer
