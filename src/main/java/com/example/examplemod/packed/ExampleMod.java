@@ -1112,10 +1112,10 @@ public class ExampleMod {
     public static ItemShield  shieldReinforcedexo;
     public static ShieldType typeBone;
     public static ItemShield  shieldBone;
-    public static ShieldType typeSyrmorite;
-    public static ItemShield  shieldSyrmorite;
-    public static ShieldType typeValonite;
-    public static ItemShield  shieldValonite;
+//    public static ShieldType typeSyrmorite;
+//    public static ItemShield  shieldSyrmorite;
+//    public static ShieldType typeValonite;
+//    public static ItemShield  shieldValonite;
     public static ShieldType typeEfrine;
     public static ItemShield  shieldEfrine;
     public static ShieldType typeNetherite;
@@ -1458,16 +1458,16 @@ public class ExampleMod {
                 .setRepair(new ItemStack(Items.iron_ingot), ShieldType.IDSensible.INSTANCE); // TODO: repair material
         shieldBone = new ItemShield(typeBone);
 
-        // ── Better Inferno / Nether ──
-        // syrmorite — tier 31, 4.75s block, 245 durability
-        typeSyrmorite = new ShieldType("syrmorite", 0.01053F, 0.05F, 245, 8, 0xFFFFFF)
-                .setRepair(new ItemStack(Items.iron_ingot), ShieldType.IDSensible.INSTANCE); // TODO: repair material
-        shieldSyrmorite = new ItemShield(typeSyrmorite);
-        // valonite — tier 32, 4.88s block, 254 durability
-        typeValonite = new ShieldType("valonite", 0.01026F, 0.05F, 254, 8, 0xFFFFFF)
-                .setRepair(new ItemStack(Items.iron_ingot), ShieldType.IDSensible.INSTANCE); // TODO: repair material
-        shieldValonite = new ItemShield(typeValonite);
-        // efrine — tier 41, 5.97s block, 345 durability
+//        // ── Better Inferno / Nether ──
+//        // syrmorite — tier 31, 4.75s block, 245 durability
+//        typeSyrmorite = new ShieldType("syrmorite", 0.01053F, 0.05F, 245, 8, 0xFFFFFF)
+//                .setRepair(new ItemStack(Items.iron_ingot), ShieldType.IDSensible.INSTANCE);
+//        shieldSyrmorite = new ItemShield(typeSyrmorite);
+//        // valonite — tier 32, 4.88s block, 254 durability
+//        typeValonite = new ShieldType("valonite", 0.01026F, 0.05F, 254, 8, 0xFFFFFF)
+//                .setRepair(new ItemStack(Items.iron_ingot), ShieldType.IDSensible.INSTANCE);
+//        shieldValonite = new ItemShield(typeValonite);
+//        // efrine — tier 41, 5.97s block, 345 durability
         typeEfrine = new ShieldType("efrine", 0.00838F, 0.05F, 345, 8, 0xFFFFFF)
                 .setRepair(new ItemStack(Items.iron_ingot), ShieldType.IDSensible.INSTANCE); // TODO: repair material
         shieldEfrine = new ItemShield(typeEfrine);
