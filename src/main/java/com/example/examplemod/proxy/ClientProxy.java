@@ -375,9 +375,7 @@ public class ClientProxy extends CommonProxy {
         MinecraftForgeClient.registerItemRenderer(ExampleMod.shieldExoskeleton, shieldRenderer);
         MinecraftForgeClient.registerItemRenderer(ExampleMod.shieldJade, shieldRenderer);
         MinecraftForgeClient.registerItemRenderer(ExampleMod.shieldReinforcedexo, shieldRenderer);
-        MinecraftForgeClient.registerItemRenderer(ExampleMod.shieldBone, shieldRenderer);
-        MinecraftForgeClient.registerItemRenderer(ExampleMod.shieldSyrmorite, shieldRenderer);
-        MinecraftForgeClient.registerItemRenderer(ExampleMod.shieldValonite, shieldRenderer);
+       // MinecraftForgeClient.registerItemRenderer(ExampleMod.shieldBone, shieldRenderer);
         MinecraftForgeClient.registerItemRenderer(ExampleMod.shieldEfrine, shieldRenderer);
         MinecraftForgeClient.registerItemRenderer(ExampleMod.shieldNetherite, shieldRenderer);
         MinecraftForgeClient.registerItemRenderer(ExampleMod.shieldZanite, shieldRenderer);

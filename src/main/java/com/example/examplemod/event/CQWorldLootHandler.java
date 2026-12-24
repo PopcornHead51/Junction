@@ -2024,7 +2024,7 @@ public class CQWorldLootHandler {
     // === LEVEL LOGIC ===============
     // ===============================
 
-    private int computeLevel(World world, EntityItem entityItem) {
+    static int computeLevel(World world, EntityItem entityItem) {
 
         int radius = 40;
         List<EntityPlayer> players = world.getEntitiesWithinAABB(

@@ -20,6 +20,7 @@ import com.example.examplemod.enums.EnumSkullType;
 import com.example.examplemod.enums.EnumTroll;
 import com.example.examplemod.event.*;
 import com.example.examplemod.item.*;
+import com.example.examplemod.item.artifacts.MetalArtifacts;
 
 //import com.example.examplemod.item.expArmory.MetallurgyIntegration;
 //import com.example.examplemod.item.expArmory.MetallurgyIntegration;
@@ -103,7 +104,7 @@ public class ExampleMod {
     public static final String MODID = "junction";
     public static final String NAME = "Junction";
     public static final String VERSION = "0.0.1";
-    public static final String DEPS = "required-after:MoreBows;after:nova_craft;after:Metallurgy;after:erebus;after:thebetweenlands;after:thebetweenlands;after:BiomesOPlenty";
+    public static final String DEPS = "required-after:MoreBows;after:nova_craft;after:Metallurgy;after:Artifacts;after:erebus;after:thebetweenlands;after:thebetweenlands;after:BiomesOPlenty";
 
     @Mod.Instance
     public static ExampleMod instance ;
@@ -178,6 +179,10 @@ public class ExampleMod {
     public static Item chocOres;
     public static Item chocTreasures;
     public static Item chocWeapons;
+    /** These turn into random artifacts. Null if the Artifacts mod is not installed. */
+    public static Item artifactLootBronze;
+    public static Item artifactLootSilver;
+    public static Item artifactLootGold;
 
     public static Item pickaxeBedrockBreaker;
 
@@ -4513,6 +4518,10 @@ public class ExampleMod {
 
         blockCyclopsSkull = new BlockCyclopsSkull().setCreativeTab(tabExampleMod) ;
         GameRegistry.registerBlock(blockCyclopsSkull, blockCyclopsSkull.getUnlocalizedName().substring(5));
+
+        if (Loader.isModLoaded("Artifacts")) {
+            MetalArtifacts.init();
+        }
     }
 
     @EventHandler

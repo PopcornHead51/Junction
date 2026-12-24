@@ -1,6 +1,7 @@
 package com.example.examplemod.event;
 
 import com.chocolate.chocolateQuest.ChocolateQuest;
+import com.example.examplemod.item.artifacts.ItemArtifactLoot;
 import com.example.examplemod.packed.ExampleMod;
 import com.wildmobsmod.items.WildMobsModItems;
 import cpw.mods.fml.common.eventhandler.SubscribeEvent;
@@ -183,11 +184,21 @@ public class DungeonChestLootReplacer {
     }
 
     private void replaceChestLoot(World world, IInventory chest, Item triggerType, Level level) {
+        // Artifact placeholders survive the refill; ArtifactLootHandler converts them right after this
+        Map<Integer, ItemStack> artifactLoot = new HashMap<Integer, ItemStack>();
         for (int i = 0; i < chest.getSizeInventory(); i++) {
+            ItemStack stack = chest.getStackInSlot(i);
+            if (stack != null && stack.getItem() instanceof ItemArtifactLoot) {
+                artifactLoot.put(i, stack);
+            }
             chest.setInventorySlotContents(i, null);
         }
 
         generateCustomLoot(world.rand, chest, triggerType, level);
+
+        for (Map.Entry<Integer, ItemStack> entry : artifactLoot.entrySet()) {
+            chest.setInventorySlotContents(entry.getKey(), entry.getValue());
+        }
     }
 
     /* =========================

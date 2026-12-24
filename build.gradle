@@ -63,6 +63,7 @@ dependencies {
 		compile fileTree(dir: 'deps', include: ['TheErebus-0.4.7-deobf.jar'])
 		compile fileTree(dir: 'deps', include: ['Metallurgy-1.7.10-4.0.9.148-deobf.jar'])
 		compile fileTree(dir: 'deps', include: ['MetallurgyCore-1.7.10-4.0.5.30-deobf.jar'])
+		compile fileTree(dir: 'deps', include: ['Artifacts-1.1.3-deobf.jar'])
 		compile fileTree(dir: 'deps', include: ['NotEnoughItems-2.7.32-GTNH-pre-dev.jar'])
 		compile fileTree(dir: 'deps', include: ['CodeChickenCore-1.4.1-dev.jar'])
 		compile fileTree(dir: 'deps', include: ['MoreBows-1.0.10-debug.jar'])
