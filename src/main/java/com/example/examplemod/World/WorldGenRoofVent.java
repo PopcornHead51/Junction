@@ -12,7 +12,7 @@ public class WorldGenRoofVent implements IWorldGenerator {
     private final StructureBedrockVentUpsideDown vent = new StructureBedrockVentUpsideDown();
 
     // Controls spacing: 8 = one vent every 8 chunks (128 blocks)
-    private static final int SPACING = 5;
+    private static final int SPACING = WorldGenBedrockVent.SPACING;
 
     @Override
     public void generate(Random rand, int chunkX, int chunkZ, World world,
@@ -28,8 +28,8 @@ public class WorldGenRoofVent implements IWorldGenerator {
 
         if (chunkX == alignedChunkX && chunkZ == alignedChunkZ) {
             // Optional jitter for slight variation
-            int x = chunkX * 16 + 8 +  - 2;
-            int z = chunkZ * 16 + 8 + - 2;
+            int x = chunkX * 16 + WorldGenBedrockVent.OFFSET;
+            int z = chunkZ * 16 + WorldGenBedrockVent.OFFSET;
             int y = 255; // Roof height
            if (world.provider.dimensionId == ExampleMod.dimensionIDVoid) {vent.generate(world, rand, x, y, z, ExampleMod.TeleporterOverworld); }
            else if (world.provider.dimensionId == ExampleMod.dimensionIDDepths) {vent.generate(world, rand, x, y, z, ExampleMod.upToVoid);}

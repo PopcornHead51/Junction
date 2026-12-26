@@ -1,6 +1,7 @@
 package com.example.examplemod.block;
 
 import com.example.examplemod.dimension.TeleporterVoid;
+import com.example.examplemod.immersive.VentPortals;
 import com.example.examplemod.packed.ExampleMod;
 import net.minecraft.block.Block;
 import net.minecraft.block.material.Material;
@@ -12,7 +13,7 @@ import net.minecraft.util.MathHelper;
 import net.minecraft.world.Teleporter;
 import net.minecraft.world.World;
 
-public class BlockDimensionPortal extends Block {
+public class BlockDimensionPortal extends Block implements IVentPortal {
 
     int targetDimension;
 
@@ -34,23 +35,34 @@ public class BlockDimensionPortal extends Block {
     public void onEntityCollidedWithBlock(World world, int x, int y, int z, Entity entity) {
         if (!world.isRemote && entity instanceof EntityPlayerMP) {
             EntityPlayerMP player = (EntityPlayerMP) entity;
-            double speed;
-            speed = player.motionY;
+            if (VentPortals.covers(player, world, x, y, z)) {
+                return;
+            }
             if (player.timeUntilPortal > 0) {
                 System.out.println("COLLISION BLOCKED BY COOLDOWN");
                 return;
             }
-            //MinecraftServer server = MinecraftServer.getServer();
-            player.timeUntilPortal = 60;
-            player.mcServer.getConfigurationManager().transferPlayerToDimension(
-                    player,
-                    targetDimension,
-                    new TeleporterVoid(player.mcServer.worldServerForDimension(targetDimension))
-            );
-            player.timeUntilPortal = 60;
-            player.motionY = speed;
-
+            transfer(player);
         }
+    }
+
+    @Override
+    public int getTargetDimension() {
+        return targetDimension;
+    }
+
+    @Override
+    public void transfer(EntityPlayerMP player) {
+        double speed = player.motionY;
+        //MinecraftServer server = MinecraftServer.getServer();
+        player.timeUntilPortal = 60;
+        player.mcServer.getConfigurationManager().transferPlayerToDimension(
+                player,
+                targetDimension,
+                new TeleporterVoid(player.mcServer.worldServerForDimension(targetDimension))
+        );
+        player.timeUntilPortal = 60;
+        player.motionY = speed;
     }
 
     @Override

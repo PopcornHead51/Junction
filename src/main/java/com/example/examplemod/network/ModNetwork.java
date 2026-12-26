@@ -19,5 +19,15 @@ public class ModNetwork {
                 PlayerLevelPacket.class,
                 nextId++,
                 Side.CLIENT);
+        INSTANCE.registerMessage(
+                VentPortalMessage.RequestHandler.class,
+                VentPortalMessage.Request.class,
+                nextId++,
+                Side.CLIENT);
+        INSTANCE.registerMessage(
+                VentPortalMessage.ChoiceHandler.class,
+                VentPortalMessage.Choice.class,
+                nextId++,
+                Side.SERVER);
     }
 }

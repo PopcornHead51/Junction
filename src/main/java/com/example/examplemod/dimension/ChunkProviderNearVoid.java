@@ -59,6 +59,10 @@ public class ChunkProviderNearVoid extends ChunkProviderGenerate implements IChu
     private float[] parabolicField = {};
     private double[] stoneNoise = new double[256];
     private MapGenBase caveGenerator = new MapGenCaves();
+    /** Rounds off the bottom of the rock. */
+    private MapGenBase undersideGenerator = new MapGenAbyssUnderside();
+    /** Vanilla caves start far below the rock of this dimension. These are made for it. */
+    private MapGenBase abyssCaveGenerator = new MapGenAbyssCaves();
     /** Holds Stronghold Generator */
     private MapGenStronghold strongholdGenerator = new MapGenStronghold();
     /** Holds Mineshaft Generator */
@@ -122,7 +126,6 @@ public class ChunkProviderNearVoid extends ChunkProviderGenerate implements IChu
 
     public void func_147424_a(int p_147424_1_, int p_147424_2_, Block[] p_147424_3_)
     {
-        int b0 = 220;
         this.biomesForGeneration = this.worldObj.getWorldChunkManager().getBiomesForGeneration(this.biomesForGeneration, p_147424_1_ * 4 - 2, p_147424_2_ * 4 - 2, 10, 10);
         this.func_147423_a(p_147424_1_ * 4, 0, p_147424_2_ * 4);
 
@@ -169,17 +172,14 @@ public class ChunkProviderNearVoid extends ChunkProviderGenerate implements IChu
 
                             for (int k3 = 0; k3 < 4; ++k3)
                             {
-                                if (k2 * 8 + l2 >= b0 - this.rand.nextInt(10) )
+                                // The underside is shaped afterwards, see undersideGenerator.
+                                if (k2 * 8 + l2 >= MapGenAbyssUnderside.ROCK_BOTTOM)
                                 {
                                     p_147424_3_[j3 += short1] = Blocks.stone;
-                                }
-                                else if (k2 * 8 + l2 < b0 - this.rand.nextInt(10) )
-                                {
-                                    p_147424_3_[j3 += short1] = Blocks.air;
                                 }
                                 else
                                 {
-                                    p_147424_3_[j3 += short1] = Blocks.stone;
+                                    p_147424_3_[j3 += short1] = Blocks.air;
                                 }
                             }
 
@@ -291,10 +291,12 @@ public class ChunkProviderNearVoid extends ChunkProviderGenerate implements IChu
         Block[] ablock = new Block[65536];
         byte[] abyte = new byte[65536];
         this.func_147424_a(par1, par2, ablock);
+        this.undersideGenerator.func_151539_a(this, this.worldObj, par1, par2, ablock);
         this.biomesForGeneration = this.worldObj.getWorldChunkManager().loadBlockGeneratorData(this.biomesForGeneration, par1 * 16, par2 * 16, 16, 16);
         this.replaceBlocksForBiome(par1, par2, ablock, abyte, this.biomesForGeneration);
         this.replaceBiomeBlocks1(par1, par2, ablock, abyte, this.biomesForGeneration);
         this.caveGenerator.func_151539_a(this, this.worldObj, par1, par2, ablock);
+        this.abyssCaveGenerator.func_151539_a(this, this.worldObj, par1, par2, ablock);
         //this.ravineGenerator.func_151539_a(this, this.worldObj, par1, par2, ablock);
 
         if (this.mapFeaturesEnabled)

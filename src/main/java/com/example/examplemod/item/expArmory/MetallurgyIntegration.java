@@ -120,9 +120,9 @@ public class MetallurgyIntegration {
         wc = initGenericAndReturn("VULCANITE","vulcanite",ExampleMod.itemVulcanite,1625865898);
         addToList(VULCANITE_WEAPONS, wc);
 
-        initJade();
+       // initJade();
         initBetweenlands();
-        initTwilightForest();
+      //  initTwilightForest();
 
         MinecraftForge.EVENT_BUS.register(new MetallurgyEffectHandler());
     }

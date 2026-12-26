@@ -3,6 +3,7 @@ package com.example.examplemod.block;
 import com.example.examplemod.dimension.TeleporterOverworldVent;
 import com.example.examplemod.dimension.TeleporterUpToVoid;
 import com.example.examplemod.dimension.TeleporterVoid;
+import com.example.examplemod.immersive.VentPortals;
 import com.example.examplemod.packed.ExampleMod;
 import com.example.examplemod.particle.EntityParticleSuctionFX;
 import cpw.mods.fml.relauncher.Side;
@@ -22,7 +23,7 @@ import net.minecraft.world.World;
 import java.util.List;
 import java.util.Random;
 
-public class BlockUpToVoid extends Block {
+public class BlockUpToVoid extends Block implements IVentPortal {
 
     int targetDim;
     public BlockUpToVoid(int targetDim,String name) {
@@ -55,21 +56,32 @@ public class BlockUpToVoid extends Block {
 
         if (!world.isRemote && entity instanceof EntityPlayerMP) {
             EntityPlayerMP player = (EntityPlayerMP) entity;
+            if (VentPortals.covers(player, world, x, y, z)) {
+                return;
+            }
 
 
             if (player.timeUntilPortal > 0) {
                 return;
             }
 
-            player.timeUntilPortal = 10;
-
-            player.mcServer.getConfigurationManager().transferPlayerToDimension(
-                    player,
-                    targetDim,
-                    new TeleporterUpToVoid(player.mcServer.worldServerForDimension(targetDim), ExampleMod.crumblingBedrock)
-            );
-
+            transfer(player);
         }
+    }
+
+    @Override
+    public int getTargetDimension() {
+        return targetDim;
+    }
+
+    @Override
+    public void transfer(EntityPlayerMP player) {
+        player.timeUntilPortal = 10;
+        player.mcServer.getConfigurationManager().transferPlayerToDimension(
+                player,
+                targetDim,
+                new TeleporterUpToVoid(player.mcServer.worldServerForDimension(targetDim), ExampleMod.crumblingBedrock)
+        );
     }
 
 

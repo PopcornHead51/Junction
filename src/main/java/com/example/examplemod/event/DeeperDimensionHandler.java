@@ -20,15 +20,12 @@ public class DeeperDimensionHandler {
 
 	@SubscribeEvent
     public void onPlayerTick(TickEvent.PlayerTickEvent event) {
-		System.out.println("j");
     		try
         	{
 				EntityPlayerMP player = (EntityPlayerMP)event.player;
-				System.out.println("t");
 
 				if(player.dimension == ExampleMod.dimensionIDAbyss && event.player.posY <= -8D)
 	        	{
-					System.out.println("k1");
 	        		player.mcServer.getConfigurationManager().transferPlayerToDimension(player, 1, new TeleporterDepths(player.mcServer.worldServerForDimension(1)));
 					player.timeUntilPortal = 60 ;
 				}
@@ -42,12 +39,10 @@ public class DeeperDimensionHandler {
         	}
     		try
         	{
-				System.out.println('s');
 	        	EntityPlayerMP player = (EntityPlayerMP)event.player;
 
 				if(player.dimension == ExampleMod.dimensionIDAbyss && event.player.posY <= -8D)
 				{
-					System.out.println("k1");
 					player.mcServer.getConfigurationManager().transferPlayerToDimension(player, 1, new TeleporterDepths(player.mcServer.worldServerForDimension(1)));
 					player.timeUntilPortal = 60 ;
 				}

@@ -80,6 +80,9 @@ import cpw.mods.fml.common.Mod.EventHandler;
 import cpw.mods.fml.common.event.FMLInitializationEvent;
 import cpw.mods.fml.common.event.FMLPreInitializationEvent;
 import cpw.mods.fml.common.event.FMLServerStartingEvent;
+import cpw.mods.fml.common.event.FMLServerAboutToStartEvent;
+import cpw.mods.fml.common.event.FMLServerStoppedEvent;
+import com.example.examplemod.immersive.VentPortals;
 import cpw.mods.fml.common.network.NetworkRegistry;
 import cpw.mods.fml.common.network.simpleimpl.SimpleNetworkWrapper;
 import cpw.mods.fml.relauncher.Side;
@@ -104,7 +107,7 @@ public class ExampleMod {
     public static final String MODID = "junction";
     public static final String NAME = "Junction";
     public static final String VERSION = "0.0.1";
-    public static final String DEPS = "required-after:MoreBows;after:nova_craft;after:Metallurgy;after:Artifacts;after:erebus;after:thebetweenlands;after:thebetweenlands;after:BiomesOPlenty";
+    public static final String DEPS = "required-after:MoreBows;after:nova_craft;after:Metallurgy;after:Artifacts;after:erebus;after:thebetweenlands;after:thebetweenlands;after:BiomesOPlenty;after:ipclassic";
 
     @Mod.Instance
     public static ExampleMod instance ;
@@ -1179,7 +1182,21 @@ public class ExampleMod {
     }
 
     @EventHandler
+    public void serverAboutToStart(FMLServerAboutToStartEvent event) {
+        com.example.examplemod.World.PitWorldGenGuard.install();
+    }
+
+    @EventHandler
+    public void serverStopped(FMLServerStoppedEvent event) {
+        VentPortals.serverStopped();
+    }
+
+    @EventHandler
     public void preInit(FMLPreInitializationEvent event) {
+
+        config = new Configuration(event.getSuggestedConfigurationFile());
+        VentPortals.loadConfig(config);
+        com.example.examplemod.World.PitWorldGenGuard.loadConfig(config);
 
         System.out.println("\n                                                                                                                                                  \n" +
                 "                                                                                                                                                  \n" +
@@ -4595,6 +4612,7 @@ public class ExampleMod {
         OfferingAltarRecipe.addRecipe(ItemMaterials.DATA.GAEAN_GEM.makeStack(), new Object[]{new ItemStack(Items.iron_ingot), "gemEmerald", new ItemStack(GameRegistry.findItem("farlanders","Endumium Crystal"))});
 
         ModNetwork.init();
+        VentPortals.init();
 
         // FMLCommonHandler.instance().bus().register(new PlayerMovementHandler());
         EntityLayerRenderer layerRenderer = new EntityLayerRenderer();

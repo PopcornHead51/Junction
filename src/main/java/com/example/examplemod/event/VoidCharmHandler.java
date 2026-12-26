@@ -15,6 +15,10 @@ import net.minecraft.network.play.server.S12PacketEntityVelocity;
 import net.minecraft.world.WorldServer;
 import net.minecraftforge.event.entity.living.LivingEvent;
 
+import java.util.HashSet;
+import java.util.Set;
+import java.util.UUID;
+
 public class VoidCharmHandler {
 
     /** Drop-in altitude above the Pit's build limit. */
@@ -25,6 +29,9 @@ public class VoidCharmHandler {
 
     /** Y at which the destination tower is quietly built, well before the drop. */
     private static final double PRELOAD_Y = 24.0D;
+
+    /** Players whose tower has been built during their current fall. */
+    private static final Set<UUID> preloaded = new HashSet<UUID>();
 
     /**
      * Indices of every amulet-type bauble slot.
@@ -43,20 +50,29 @@ public class VoidCharmHandler {
         EntityPlayerMP player = (EntityPlayerMP) event.entityLiving;
         if (player.worldObj == null || player.worldObj.isRemote) return;
         if (player.dimension != ExampleMod.dimensionIDAbyss) return;
-        if (player.posY > PRELOAD_Y) return;
+        if (player.posY > PRELOAD_Y) {
+            preloaded.remove(player.getUniqueID());
+            return;
+        }
 
         if (!hasCharm(player)) return;
+
+        // Build the tower once on the way down and then leave the Pit alone until
+        // the drop. While nobody is in the Pit, vanilla unloads all of its chunks,
+        // and then the whole dimension, every tick. Asking for the tower on every
+        // tick would load and save all of that again each time. Once built, the
+        // tower is on disk, so the drop only has to read it.
+        boolean dropping = player.posY <= TRIGGER_Y;
+        if (!dropping && !preloaded.add(player.getUniqueID())) return;
 
         int[] towerChunk = WorldGenPitTower.nearestTowerChunkXZ(player.posX, player.posZ);
         WorldServer pit = player.mcServer.worldServerForDimension(ExampleMod.dimensionIDPit);
         if (pit == null) return;
 
-        // Build the tower on the way down rather than during the transfer tick.
-        // loadChunk is a no-op once the chunks are in memory, so calling this
-        // every tick through the fall costs nothing after the first hit.
         WorldGenPitTower.ensureTowerGenerated(pit, towerChunk[0], towerChunk[1]);
 
-        if (player.posY > TRIGGER_Y) return;
+        if (!dropping) return;
+        preloaded.remove(player.getUniqueID());
 
         // Capture downward velocity BEFORE the transfer resets it
         double motionY = Math.min(player.motionY, 0.0D); // only preserve downward, never upward
