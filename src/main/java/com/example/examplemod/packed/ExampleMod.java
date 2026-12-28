@@ -82,6 +82,7 @@ import cpw.mods.fml.common.event.FMLPreInitializationEvent;
 import cpw.mods.fml.common.event.FMLServerStartingEvent;
 import cpw.mods.fml.common.event.FMLServerAboutToStartEvent;
 import cpw.mods.fml.common.event.FMLServerStoppedEvent;
+import com.example.examplemod.immersive.PortalGadget;
 import com.example.examplemod.immersive.VentPortals;
 import cpw.mods.fml.common.network.NetworkRegistry;
 import cpw.mods.fml.common.network.simpleimpl.SimpleNetworkWrapper;
@@ -1196,6 +1197,7 @@ public class ExampleMod {
 
         config = new Configuration(event.getSuggestedConfigurationFile());
         VentPortals.loadConfig(config);
+        PortalGadget.loadConfig(config);
         com.example.examplemod.World.PitWorldGenGuard.loadConfig(config);
 
         System.out.println("\n                                                                                                                                                  \n" +
@@ -4613,6 +4615,7 @@ public class ExampleMod {
 
         ModNetwork.init();
         VentPortals.init();
+        PortalGadget.init();
 
         // FMLCommonHandler.instance().bus().register(new PlayerMovementHandler());
         EntityLayerRenderer layerRenderer = new EntityLayerRenderer();

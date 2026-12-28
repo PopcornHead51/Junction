@@ -207,6 +207,7 @@ public class VentPortals {
 
     /** Forget everything about the world that was just closed. */
     public static void serverStopped() {
+        PortalMotions.serverStopped();
         if (instance == null) return;
         instance.vents.clear();
         instance.nearby.clear();

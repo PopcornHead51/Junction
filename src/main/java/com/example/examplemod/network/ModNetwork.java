@@ -29,5 +29,15 @@ public class ModNetwork {
                 VentPortalMessage.Choice.class,
                 nextId++,
                 Side.SERVER);
+        INSTANCE.registerMessage(
+                PortalGadgetMessage.Handler.class,
+                PortalGadgetMessage.class,
+                nextId++,
+                Side.SERVER);
+        INSTANCE.registerMessage(
+                PortalMotionMessage.Handler.class,
+                PortalMotionMessage.class,
+                nextId++,
+                Side.CLIENT);
     }
 }
